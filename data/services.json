@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T23:51:11Z",
+  "generated": "2026-12-24T12:49:25Z",
   "license": {
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
@@ -1703,7 +1703,7 @@
       ],
       "payment_methods": [],
       "onion": null,
-      "no_js": null,
+      "no_js": true,
       "last_test": null,
       "rating": null,
       "sponsored": false,
@@ -4405,7 +4405,7 @@
       ],
       "payment_methods": [],
       "onion": "silentxwxzkwpftbscmuwy5yuxbfvgzb2nlpzgc26rd4sdmimtujblid.onion",
-      "no_js": null,
+      "no_js": true,
       "last_test": null,
       "rating": null,
       "sponsored": false,
@@ -4944,7 +4944,7 @@
       ],
       "payment_methods": [],
       "onion": "5gxnpixptykyv5fchr2qidjbrazjewswx77ddrqowpcmwmmgll57daid.onion",
-      "no_js": null,
+      "no_js": true,
       "last_test": null,
       "rating": null,
       "sponsored": false,
