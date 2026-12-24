@@ -9,7 +9,7 @@
 <a href="https://nokychub.com/feed.xml"><b>RSS</b></a>
 </p>
 
-nokychub is a directory of services you can use with Monero or Zcash and without KYC. Every grade comes from the service's own terms, with sources.
+nokychub is a community directory of services you can use with Monero or Zcash, without handing over your passport or other hassle. Every grade comes from the service's own terms, with sources.
 
 This repository holds our open data, refreshed once a day, and the description of our MCP server. The code of the site is not here. Cloning this repository does not require a selfie.
 
