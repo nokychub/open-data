@@ -200,8 +200,8 @@ def main():
     head = f"Since {day(datetime.date.fromisoformat(old['date']))}" if old else ""
     L += ["", "## The numbers", "", f"| | Now |{' ' + head + ' |' if old else ''}", "|---|--:|" + ("--:|" if old else "")]
     L += [f"| {v} | {now[k]} |" + (f" {delta(k)} |" if old else "") for k, v in title.items() if now[k] != ""]
-    L += ["", "## Monero and Zcash by category", "", "| Category | Services | Monero | Zcash | Both |", "|---|--:|--:|--:|--:|"]
-    L += [f"| {md(c['name'])} | {c['services']} | {c['monero']} ({pct(c['monero'], c['services'])}%) | {c['zcash']} ({pct(c['zcash'], c['services'])}%) | {c['both']} |" for c in coins["categories"]]
+    L += ["", "## Monero and Zcash by category", "", "The number of listed services in brackets.", "", "| Category | Monero | Zcash |", "|---|--:|--:|"]
+    L += [f"| {md(c['name'])} ({c['services']}) | {c['monero']} · {pct(c['monero'], c['services'])}% | {c['zcash']} · {pct(c['zcash'], c['services'])}% |" for c in coins["categories"]]
     L += ["", "| Grade | Take Monero | Take Zcash |", "|---|--:|--:|"]
     L += [f"| {g} | {m['grades'][k]} | {z['grades'][k]} |" for g, k in (("A, never asks", "A"), ("B, only when flagged", "B"), ("C, depends", "C"), ("Not decided yet", "pending"), ("No grade by kind", "no_grade"))]
     # changes
