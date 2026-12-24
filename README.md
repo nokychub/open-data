@@ -10,15 +10,15 @@
 
 nokychub is a directory of services you can use with Monero or Zcash and without KYC. Every grade comes from the service's own terms, with sources.
 
-This repository holds our open data, refreshed once a day, and the description of our MCP server. The code of the site is not here. Cloning it does not require a selfie.
+This repository holds our open data, refreshed once a day, and the description of our MCP server. The code of the site is not here. Cloning this repository does not require a selfie.
 
 ## The grades
 
-| | Grade | What it means |
-|:-:|---|---|
-| <img src="assets/grade-a.png" alt="A" width="32"> | never asks | No ID, selfie or phone at any point, including withdrawals, large amounts and disputes |
-| <img src="assets/grade-b.png" alt="B" width="32"> | only when flagged | No KYC at signup, but the terms allow ID requests if a risk system flags a transaction |
-| <img src="assets/grade-c.png" alt="C" width="32"> | depends | Some products, regions or limits need ID |
+<img src="assets/grade-a.png" alt="A" width="28" height="28" align="top"> **never asks**<br>No ID, selfie or phone at any point, including withdrawals, large amounts and disputes.
+
+<img src="assets/grade-b.png" alt="B" width="28" height="28" align="top"> **only when flagged**<br>No KYC at signup, but the terms allow ID requests if a risk system flags a transaction.
+
+<img src="assets/grade-c.png" alt="C" width="28" height="28" align="top"> **depends**<br>Some products, regions or limits need ID.
 
 Grades and the order of listings are never for sale.
 
@@ -30,7 +30,7 @@ Grades and the order of listings are never for sale.
 | [`mcp/`](mcp/) | How to connect a client to `https://nokychub.com/mcp` |
 | [`tools/`](tools/) | The script that refreshes the data |
 
-## Something is wrong?
+## Something wrong?
 
 Open an issue with a source, or write to info@nokychub.com. If your service is named here and the case is resolved, tell us and we update the entry.
 
