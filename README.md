@@ -41,3 +41,5 @@ Please keep personal data, order numbers and addresses out of issues. For a priv
 ## Licence
 
 Our own data and text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), attribution "nokychub.com". Quotes from the terms of services belong to their owners and are quoted for reference. The scripts in `tools/` are under the MIT licence, see their headers. The nokychub name and logo are not covered by these licences.
+
+#Monero #Zcash #NoKYC #Privacy

@@ -10,6 +10,7 @@ Needs curl. Every sentence is computed from the numbers; nothing is written by h
 import argparse, collections, csv, datetime, html, io, json, os, re, subprocess, sys
 
 SITE = "https://nokychub.com"
+TAGS = "#Monero #Zcash #NoKYC"
 XMR, ZEC = "#ff8a00", "#f4b728"  # the coins' colours on the site
 COLS = ["date", "services", "monero", "zcash", "both", "only_monero", "only_zcash", "neither", "monero_a", "monero_b", "monero_c", "zcash_a", "zcash_b",
         "zcash_c", "zcash_shielded", "zcash_transparent", "monero_onion", "zcash_onion", "delisted", "scam_reports", "cautions", "fake_copies"]
@@ -224,7 +225,7 @@ def main():
         L += ["", "## New fake copies", "", "Never open these. The real address is on our page of the service.", ""]
         L += [f"- `{f['fake_domain']}` imitates {link(f['imitates']['name'], f['imitates']['html_url'])}" for f in fresh]
     L += ["", "---", "", "Counted from the public data of [nokychub.com](https://nokychub.com/stats): the numbers as they were on " + day(datetime.date.fromisoformat(stats["generated"][:10])) + ", the events from the "
-          "[changelog](https://nokychub.com/changelog) and the [Zcash feed](https://nokychub.com/zcash/feed.xml). A listing is not a recommendation. Licence: CC BY 4.0.", "", "[All reports](README.md)"]
+          "[changelog](https://nokychub.com/changelog) and the [Zcash feed](https://nokychub.com/zcash/feed.xml). A listing is not a recommendation. Licence: CC BY 4.0.", "", "[All reports](README.md)", "", TAGS]
     os.makedirs(os.path.join(q.out, "charts"), exist_ok=True)
     buf = io.StringIO()
     w = csv.DictWriter(buf, COLS, lineterminator="\n", extrasaction="ignore")
