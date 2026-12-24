@@ -3,6 +3,7 @@
 <p align="center">
 <a href="https://nokychub.com"><b>Directory</b></a> ·
 <a href="data/"><b>Data</b></a> ·
+<a href="weekly/"><b>Weekly report</b></a> ·
 <a href="mcp/"><b>MCP server</b></a> ·
 <a href="https://nokychub.com/grading"><b>How we grade</b></a> ·
 <a href="https://nokychub.com/feed.xml"><b>RSS</b></a>
@@ -27,8 +28,9 @@ Grades and the order of listings are never for sale.
 | Folder | What you get |
 |---|---|
 | [`data/`](data/) | Scam reports, cautions, delisted services and the whole list with grades, as JSON and CSV |
+| [`weekly/`](weekly/) | What changed in a week, and Monero compared with Zcash, with a chart |
 | [`mcp/`](mcp/) | How to connect a client to `https://nokychub.com/mcp` |
-| [`tools/`](tools/) | The script that refreshes the data |
+| [`tools/`](tools/) | The scripts that refresh the data and write the report |
 
 ## Something wrong?
 
@@ -38,4 +40,4 @@ Please keep personal data, order numbers and addresses out of issues. For a priv
 
 ## Licence
 
-Our own data and text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), attribution "nokychub.com". Quotes from the terms of services belong to their owners and are quoted for reference. `tools/update.py` is under the MIT licence, see its header. The nokychub name and logo are not covered by these licences.
+Our own data and text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), attribution "nokychub.com". Quotes from the terms of services belong to their owners and are quoted for reference. The scripts in `tools/` are under the MIT licence, see their headers. The nokychub name and logo are not covered by these licences.

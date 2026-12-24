@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 776" width="1000" height="776" role="img" aria-label="Listed services that take Monero and Zcash, by category" font-family="Archivo, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="1000" height="776" rx="10" fill="#0b0b0b"/>
+<rect y="768" width="1000" height="8" fill="#ff8a00"/>
+<text x="500" y="44" font-size="26" fill="#fff" text-anchor="middle" font-weight="700">Who takes what</text>
+<rect x="75" y="70" width="14" height="14" rx="3" fill="#ff8a00"/>
+<text x="97" y="83" font-size="18" fill="#fff" text-anchor="start" font-weight="700">Monero</text>
+<rect x="911" y="70" width="14" height="14" rx="3" fill="#f4b728"/>
+<text x="903" y="83" font-size="18" fill="#fff" text-anchor="end" font-weight="700">Zcash</text>
+<text x="500" y="83" font-size="15" fill="#8f8f8f" text-anchor="middle" font-weight="500">services per category</text>
+<text x="500" y="139" font-size="17" fill="#fff" text-anchor="middle" font-weight="600">Swaps</text>
+<path d="M405 122H79Q75 122 75 126V140Q75 144 79 144H405Z" fill="#ff8a00"/>
+<text x="66" y="139" font-size="16" fill="#c9c9c9" text-anchor="end" font-weight="600">21</text>
+<path d="M595 122H858Q862 122 862 126V140Q862 144 858 144H595Z" fill="#f4b728"/>
+<text x="871" y="139" font-size="16" fill="#c9c9c9" text-anchor="start" font-weight="600">17</text>
+<text x="500" y="179" font-size="17" fill="#fff" text-anchor="middle" font-weight="600">Charities</text>
+<path d="M405 162H189Q185 162 185 166V180Q185 184 189 184H405Z" fill="#ff8a00"/>
+<text x="176" y="179" font-size="16" fill="#c9c9c9" text-anchor="end" font-weight="600">14</text>
+<path d="M595 162H921Q925 162 925 166V180Q925 184 921 184H595Z" fill="#f4b728"/>
+<text x="934" y="179" font-size="16" fill="#c9c9c9" text-anchor="start" font-weight="600">21</text>
+<text x="500" y="219" font-size="17" fill="#fff" text-anchor="middle" font-weight="600">Wallets</text>
+<path d="M405 202H220Q216 202 216 206V220Q216 224 220 224H405Z" fill="#ff8a00"/>
+<text x="207" y="219" font-size="16" fill="#c9c9c9" text-anchor="end" font-weight="600">12</text>
+<path d="M595 202H874Q878 202 878 206V220Q878 224 874 224H595Z" fill="#f4b728"/>
+<text x="887" y="219" font-size="16" fill="#c9c9c9" text-anchor="start" font-weight="600">18</text>
+<text x="500" y="259" font-size="17" fill="#fff" text-anchor="middle" font-weight="600">Hosting &amp; VPS</text>
+<path d="M405 242H158Q154 242 154 246V260Q154 264 158 264H405Z" fill="#ff8a00"/>
+<text x="145" y="259" font-size="16" fill="#c9c9c9" text-anchor="end" font-weight="600">16</text>
+<path d="M595 242H670Q674 242 674 246V260Q674 264 670 264H595Z" fill="#f4b728"/>
+<text x="683" y="259" font-size="16" fill="#c9c9c9" text-anchor="start" font-weight="600">5</text>
+<text x="500" y="299" font-size="17" fill="#fff" text-anchor="middle" font-weight="600">Tools</text>
+<path d="M405 282H142Q138 282 138 286V300Q138 304 142 304H405Z" fill="#ff8a00"/>
+<text x="129" y="299" font-size="16" fill="#c9c9c9" text-anchor="end" font-weight="600">17</text>
+<path d="M595 282H638Q642 282 642 286V300Q642 304 638 304H595Z" fill="#f4b728"/>
+<text x="651" y="299" font-size="16" fill="#c9c9c9" text-anchor="start" font-weight="600">3</text>
+<text x="500" y="339" font-size="17" fill="#fff" text-anchor="middle" font-weight="600">VPN</text>
+<path d="M405 322H173Q169 322 169 326V340Q169 344 173 344H405Z" fill="#ff8a00"/>
+<text x="160" y="339" font-size="16" fill="#c9c9c9" text-anchor="end" font-weight="600">15</text>
+<path d="M595 322H654Q658 322 658 326V340Q658 344 654 344H595Z" fill="#f4b728"/>
+<text x="667" y="339" font-size="16" fill="#c9c9c9" text-anchor="start" font-weight="600">4</text>
+<text x="500" y="379" font-size="17" fill="#fff" text-anchor="middle" font-weight="600">Goods &amp; services</text>
+<path d="M405 362H236Q232 362 232 366V380Q232 384 236 384H405Z" fill="#ff8a00"/>
+<text x="223" y="379" font-size="16" fill="#c9c9c9" text-anchor="end" font-weight="600">11</text>
+<path d="M595 362H670Q674 362 674 366V380Q674 384 670 384H595Z" fill="#f4b728"/>
+<text x="683" y="379" font-size="16" fill="#c9c9c9" text-anchor="start" font-weight="600">5</text>
+<text x="500" y="419" font-size="17" fill="#fff" text-anchor="middle" font-weight="600">eSIM &amp; SMS</text>
+<path d="M405 402H205Q201 402 201 406V420Q201 424 205 424H405Z" fill="#ff8a00"/>
+<text x="192" y="419" font-size="16" fill="#c9c9c9" text-anchor="end" font-weight="600">13</text>
+<path d="M595 402H622Q626 402 626 406V420Q626 424 622 424H595Z" fill="#f4b728"/>
+<text x="635" y="419" font-size="16" fill="#c9c9c9" text-anchor="start" font-weight="600">2</text>
+<text x="500" y="459" font-size="17" fill="#fff" text-anchor="middle" font-weight="600">Email</text>
+<path d="M405 442H252Q248 442 248 446V460Q248 464 252 464H405Z" fill="#ff8a00"/>
+<text x="239" y="459" font-size="16" fill="#c9c9c9" text-anchor="end" font-weight="600">10</text>
+<path d="M595 442H607Q611 442 611 446V460Q611 464 607 464H595Z" fill="#f4b728"/>
+<text x="620" y="459" font-size="16" fill="#c9c9c9" text-anchor="start" font-weight="600">1</text>
+<text x="500" y="499" font-size="17" fill="#fff" text-anchor="middle" font-weight="600">Gift cards</text>
+<path d="M405 482H299Q295 482 295 486V500Q295 504 299 504H405Z" fill="#ff8a00"/>
+<text x="286" y="499" font-size="16" fill="#c9c9c9" text-anchor="end" font-weight="600">7</text>
+<path d="M595 482H638Q642 482 642 486V500Q642 504 638 504H595Z" fill="#f4b728"/>
+<text x="651" y="499" font-size="16" fill="#c9c9c9" text-anchor="start" font-weight="600">3</text>
+<text x="500" y="539" font-size="17" fill="#fff" text-anchor="middle" font-weight="600">Domains</text>
+<path d="M405 522H283Q279 522 279 526V540Q279 544 283 544H405Z" fill="#ff8a00"/>
+<text x="270" y="539" font-size="16" fill="#c9c9c9" text-anchor="end" font-weight="600">8</text>
+<path d="M595 522H607Q611 522 611 526V540Q611 544 607 544H595Z" fill="#f4b728"/>
+<text x="620" y="539" font-size="16" fill="#c9c9c9" text-anchor="start" font-weight="600">1</text>
+<text x="500" y="579" font-size="17" fill="#fff" text-anchor="middle" font-weight="600">Cards</text>
+<path d="M405 562H330Q326 562 326 566V580Q326 584 330 584H405Z" fill="#ff8a00"/>
+<text x="317" y="579" font-size="16" fill="#c9c9c9" text-anchor="end" font-weight="600">5</text>
+<text x="604" y="579" font-size="16" fill="#8f8f8f" text-anchor="start" font-weight="600">0</text>
+<text x="500" y="619" font-size="17" fill="#fff" text-anchor="middle" font-weight="600">P2P</text>
+<path d="M405 602H362Q358 602 358 606V620Q358 624 362 624H405Z" fill="#ff8a00"/>
+<text x="349" y="619" font-size="16" fill="#c9c9c9" text-anchor="end" font-weight="600">3</text>
+<path d="M595 602H607Q611 602 611 606V620Q611 624 607 624H595Z" fill="#f4b728"/>
+<text x="620" y="619" font-size="16" fill="#c9c9c9" text-anchor="start" font-weight="600">1</text>
+<text x="500" y="659" font-size="17" fill="#fff" text-anchor="middle" font-weight="600">Marketplaces</text>
+<path d="M405 642H362Q358 642 358 646V660Q358 664 362 664H405Z" fill="#ff8a00"/>
+<text x="349" y="659" font-size="16" fill="#c9c9c9" text-anchor="end" font-weight="600">3</text>
+<text x="604" y="659" font-size="16" fill="#8f8f8f" text-anchor="start" font-weight="600">0</text>
+<text x="500" y="699" font-size="17" fill="#fff" text-anchor="middle" font-weight="600">Food &amp; cafes</text>
+<text x="396" y="699" font-size="16" fill="#8f8f8f" text-anchor="end" font-weight="600">0</text>
+<path d="M595 682H607Q611 682 611 686V700Q611 704 607 704H595Z" fill="#f4b728"/>
+<text x="620" y="699" font-size="16" fill="#c9c9c9" text-anchor="start" font-weight="600">1</text>
+<text x="500" y="750" font-size="14" fill="#8f8f8f" text-anchor="middle" font-weight="500">nokychub.com, 23 December 2026, CC BY 4.0</text>
+</svg>
