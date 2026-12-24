@@ -1,0 +1,192 @@
+{
+  "generated": "2026-12-24T13:36:06Z",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "nokychub.com",
+  "license_scope": "The licence covers our own data and text; quotes from services' terms remain their owners' and are quoted for reference.",
+  "count": 18,
+  "fake_copies": [
+    {
+      "fake_domain": "guarda-app.com",
+      "imitates": {
+        "name": "Guarda Wallet",
+        "slug": "guarda-wallet",
+        "html_url": "https://nokychub.com/s/guarda-wallet"
+      },
+      "first_seen": "2026-12-23",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "baltex.cc",
+      "imitates": {
+        "name": "Baltex",
+        "slug": "baltex",
+        "html_url": "https://nokychub.com/s/baltex"
+      },
+      "first_seen": "2026-12-18",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "coinomii.com",
+      "imitates": {
+        "name": "Coinomi",
+        "slug": "coinomi",
+        "html_url": "https://nokychub.com/s/coinomi"
+      },
+      "first_seen": "2026-12-18",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "ffswap.io",
+      "imitates": {
+        "name": "FixedFloat",
+        "slug": "fixedfloat",
+        "html_url": "https://nokychub.com/s/fixedfloat"
+      },
+      "first_seen": "2026-12-16",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "orangefren.co",
+      "imitates": {
+        "name": "OrangeFren",
+        "slug": "orangefren",
+        "html_url": "https://nokychub.com/s/orangefren"
+      },
+      "first_seen": "2026-12-08",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "trocadoor.app",
+      "imitates": {
+        "name": "Trocador",
+        "slug": "trocador",
+        "html_url": "https://nokychub.com/s/trocador"
+      },
+      "first_seen": "2026-12-08",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "mullvad.app",
+      "imitates": {
+        "name": "Mullvad VPN",
+        "slug": "mullvad",
+        "html_url": "https://nokychub.com/s/mullvad"
+      },
+      "first_seen": "2026-12-02",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "protonvpn.cc",
+      "imitates": {
+        "name": "Proton VPN",
+        "slug": "proton-vpn",
+        "html_url": "https://nokychub.com/s/proton-vpn"
+      },
+      "first_seen": "2026-12-01",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "windscribe-app.com",
+      "imitates": {
+        "name": "Windscribe",
+        "slug": "windscribe",
+        "html_url": "https://nokychub.com/s/windscribe"
+      },
+      "first_seen": "2026-12-01",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "steaalthex.io",
+      "imitates": {
+        "name": "StealthEX",
+        "slug": "stealthex",
+        "html_url": "https://nokychub.com/s/stealthex"
+      },
+      "first_seen": "2026-12-01",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "stealthexx.io",
+      "imitates": {
+        "name": "StealthEX",
+        "slug": "stealthex",
+        "html_url": "https://nokychub.com/s/stealthex"
+      },
+      "first_seen": "2026-12-01",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "steealthex.io",
+      "imitates": {
+        "name": "StealthEX",
+        "slug": "stealthex",
+        "html_url": "https://nokychub.com/s/stealthex"
+      },
+      "first_seen": "2026-12-01",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "sstealthex.io",
+      "imitates": {
+        "name": "StealthEX",
+        "slug": "stealthex",
+        "html_url": "https://nokychub.com/s/stealthex"
+      },
+      "first_seen": "2026-12-01",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "steallthex.io",
+      "imitates": {
+        "name": "StealthEX",
+        "slug": "stealthex",
+        "html_url": "https://nokychub.com/s/stealthex"
+      },
+      "first_seen": "2026-12-01",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "stealtheex.io",
+      "imitates": {
+        "name": "StealthEX",
+        "slug": "stealthex",
+        "html_url": "https://nokychub.com/s/stealthex"
+      },
+      "first_seen": "2026-12-01",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "sttealthex.io",
+      "imitates": {
+        "name": "StealthEX",
+        "slug": "stealthex",
+        "html_url": "https://nokychub.com/s/stealthex"
+      },
+      "first_seen": "2026-12-01",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "stealtthex.io",
+      "imitates": {
+        "name": "StealthEX",
+        "slug": "stealthex",
+        "html_url": "https://nokychub.com/s/stealthex"
+      },
+      "first_seen": "2026-12-01",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
+    {
+      "fake_domain": "orangefren.net",
+      "imitates": {
+        "name": "OrangeFren",
+        "slug": "orangefren",
+        "html_url": "https://nokychub.com/s/orangefren"
+      },
+      "first_seen": "2026-12-01",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    }
+  ]
+}

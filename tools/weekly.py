@@ -10,7 +10,7 @@ Needs curl. Every sentence is computed from the numbers; nothing is written by h
 import argparse, collections, csv, datetime, html, io, json, os, re, subprocess, sys
 
 SITE = "https://nokychub.com"
-TAGS = "#Monero #Zcash #NoKYC"
+TAGS = "#Monero #Zcash #NoKYC #nokychub #NotEvenYourAge"
 XMR, ZEC = "#ff8a00", "#f4b728"  # the coins' colours on the site
 COLS = ["date", "services", "monero", "zcash", "both", "only_monero", "only_zcash", "neither", "monero_a", "monero_b", "monero_c", "zcash_a", "zcash_b",
         "zcash_c", "zcash_shielded", "zcash_transparent", "monero_onion", "zcash_onion", "delisted", "scam_reports", "cautions", "fake_copies"]

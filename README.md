@@ -27,7 +27,8 @@ Grades and the order of listings are never for sale.
 
 | Folder | What you get |
 |---|---|
-| [`data/`](data/) | Scam reports, cautions, delisted services and the whole list with grades, as JSON and CSV |
+| [`data/`](data/) | Scam reports, fake copies of services, cautions, delisted services and the whole list with grades, as JSON and CSV |
+| [`data/fake-copies-hosts.txt`](data/fake-copies-hosts.txt) | The fake copies as a block list in hosts format |
 | [`weekly/`](weekly/) | What changed in a week, and Monero compared with Zcash, with a chart |
 | [`mcp/`](mcp/) | How to connect a client to `https://nokychub.com/mcp` |
 | [`tools/`](tools/) | The scripts that refresh the data and write the report |
@@ -42,4 +43,4 @@ Please keep personal data, order numbers and addresses out of issues. For a priv
 
 Our own data and text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), attribution "nokychub.com". Quotes from the terms of services belong to their owners and are quoted for reference. The scripts in `tools/` are under the MIT licence, see their headers. The nokychub name and logo are not covered by these licences.
 
-#Monero #Zcash #NoKYC #Privacy
+#Monero #Zcash #NoKYC #Privacy #nokychub #NotEvenYourAge
