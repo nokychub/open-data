@@ -1,44 +1,41 @@
-# nokychub: open data and MCP server
+<p align="center"><a href="https://nokychub.com"><img src="assets/readme.png" alt="nokychub: Pay with Monero. Skip the KYC." width="100%"></a></p>
 
-[nokychub](https://nokychub.com) is a directory of services you can use with Monero or Zcash and without KYC. Each service is graded A, B or C from its own terms, with sources.
+<p align="center">
+<a href="https://nokychub.com"><b>Directory</b></a> ·
+<a href="data/"><b>Data</b></a> ·
+<a href="mcp/"><b>MCP server</b></a> ·
+<a href="https://nokychub.com/grading"><b>How we grade</b></a> ·
+<a href="https://nokychub.com/feed.xml"><b>RSS</b></a>
+</p>
 
-This repository holds two things:
+nokychub is a directory of services you can use with Monero or Zcash and without KYC. Every grade comes from the service's own terms, with sources.
 
-- `data/`: daily copies of our public data files
-- `mcp/`: how to connect to our MCP server
+This repository holds our open data, refreshed once a day, and the description of our MCP server. The code of the site is not here. Cloning it does not require a selfie.
 
-The site itself is not in this repository.
+## The grades
 
-## Data
+| | Grade | What it means |
+|:-:|---|---|
+| <img src="assets/grade-a.png" alt="A" width="32"> | never asks | No ID, selfie or phone at any point, including withdrawals, large amounts and disputes |
+| <img src="assets/grade-b.png" alt="B" width="32"> | only when flagged | No KYC at signup, but the terms allow ID requests if a risk system flags a transaction |
+| <img src="assets/grade-c.png" alt="C" width="32"> | depends | Some products, regions or limits need ID |
 
-| File | What is in it |
+Grades and the order of listings are never for sale.
+
+## What is inside
+
+| Folder | What you get |
 |---|---|
-| [data/scams.json](data/scams.json) | Services that other sites report as scams, each with its sources and what they say |
-| [data/scam-domains.csv](data/scam-domains.csv) | The same reports, one line per reported domain |
-| [data/cautions.json](data/cautions.json) | Sites that need attention: indirect signs we noticed ourselves, with what we saw and when |
-| [data/delisted.json](data/delisted.json) | Services that shut down or were removed, with the reason |
-| [data/services.json](data/services.json) | Every listed service with its grade |
-| [data/services.csv](data/services.csv) | The same list as a table |
+| [`data/`](data/) | Scam reports, cautions, delisted services and the whole list with grades, as JSON and CSV |
+| [`mcp/`](mcp/) | How to connect a client to `https://nokychub.com/mcp` |
+| [`tools/`](tools/) | The script that refreshes the data |
 
-How to read it:
+## Something is wrong?
 
-- A scam report is what the linked source says. We did not test the case ourselves unless the entry says so.
-- A caution is not proof of fraud. Do not use `cautions.json` as a block list.
-- An entry can change or go away: a report stays public only while at least one of its sources is online.
-- The live files are at `https://nokychub.com/api/v1/`, for example [scams.json](https://nokychub.com/api/v1/scams.json). Use them when you need today's state.
+Open an issue with a source, or write to info@nokychub.com. If your service is named here and the case is resolved, tell us and we update the entry.
 
-To follow changes, use the [RSS feed](https://nokychub.com/feed.xml) or the commit history of `data/`.
-
-## MCP server
-
-Endpoint: `https://nokychub.com/mcp` (streamable HTTP, no account, no key). Setup and the list of tools: [mcp/README.md](mcp/README.md).
-
-## Corrections
-
-Wrong or outdated entry? Open an issue with a source, or write to info@nokychub.com. If your service is named here and the case is resolved, tell us and we update the entry.
-
-Please do not post personal data, order numbers or addresses in issues. Private reports: https://nokychub.com/report
+Please keep personal data, order numbers and addresses out of issues. For a private report use [nokychub.com/report](https://nokychub.com/report).
 
 ## Licence
 
-Our own data and text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), attribution "nokychub.com". Quotes from the terms of services belong to their owners and are quoted for reference. `tools/update.py` is under the MIT licence, see its header.
+Our own data and text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), attribution "nokychub.com". Quotes from the terms of services belong to their owners and are quoted for reference. `tools/update.py` is under the MIT licence, see its header. The nokychub name and logo are not covered by these licences.

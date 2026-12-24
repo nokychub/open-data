@@ -1,6 +1,6 @@
-# nokychub MCP server
+<p align="center"><a href="https://nokychub.com"><img src="../assets/mcp.png" alt="nokychub MCP server: No account. No key. No questions." width="100%"></a></p>
 
-A remote MCP server. Nothing to install, no account, no key.
+A remote MCP server. Nothing to install.
 
 - Endpoint: `https://nokychub.com/mcp`
 - Transport: streamable HTTP (POST), protocol 2025-06-18
@@ -40,8 +40,10 @@ curl -s https://nokychub.com/mcp -H 'Content-Type: application/json' \
 
 ## Reading the answers
 
-- Grade A: never asks for KYC. B: only when a payment is flagged. C: depends on the case. No grade: not decided yet, or the entry is software or an information site.
+- Grade A: never asks. B: only when flagged. C: depends. No grade: not decided yet, or the entry is software or an information site.
 - `grade_preliminary: true` means the operator has not confirmed the grade yet.
 - A scam report is the word of the linked source. A caution is a set of indirect signs, not proof.
 
 Full description: https://nokychub.com/llms.txt
+
+[Back to the start](../README.md)
