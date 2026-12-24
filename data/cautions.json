@@ -1,0 +1,436 @@
+{
+  "generated": "2026-12-23T23:51:09Z",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "nokychub.com",
+  "license_scope": "The licence covers our own data and text; quotes from services' terms remain their owners' and are quoted for reference.",
+  "count": 2,
+  "cautions": [
+    {
+      "title": "Three VPS submissions from a group of eleven sites at one IP address",
+      "slug": "cloakvps-network",
+      "label": "needs attention",
+      "opened_at": "2026-12-22",
+      "updated_at": "2026-12-22T17:45:43Z",
+      "summary": "ForgeKVM, BorderVPS and CloakVPS were sent to us as separate services. They answer from one IP address, together with seven more hosting and domain shops and RackVerdict, a list of services that marks five of these shops as verified. All the domains were registered in December 2026, while several pages show price checks dated weeks earlier.",
+      "sites": [
+        {
+          "name": "ForgeKVM",
+          "host": "forgekvm.com",
+          "says_of_itself": "Operated by DomaineGoat LLC (Panama)",
+          "submitted_at": "2026-12-20T11:10:21Z"
+        },
+        {
+          "name": "BorderVPS",
+          "host": "bordervps.com",
+          "says_of_itself": "No-KYC offshore VPS",
+          "submitted_at": "2026-12-20T11:10:22Z"
+        },
+        {
+          "name": "CloakVPS",
+          "host": "cloakvps.com",
+          "says_of_itself": "Registered in Panama; company to be named later",
+          "submitted_at": "2026-12-21T02:43:46Z"
+        },
+        {
+          "name": "SatsRack",
+          "host": "satsrack.com",
+          "says_of_itself": "Operated by SatsRack (Panama)",
+          "submitted_at": null
+        },
+        {
+          "name": "TideKVM",
+          "host": "tidekvm.com",
+          "says_of_itself": "Operated by TideKVM (Panama)",
+          "submitted_at": null
+        },
+        {
+          "name": "DiskHarbor",
+          "host": "diskharbor.com",
+          "says_of_itself": "Operated by DiskHarbor (Panama)",
+          "submitted_at": null
+        },
+        {
+          "name": "RackSurge",
+          "host": "racksurge.com",
+          "says_of_itself": "Operated by RackSurge (Panama)",
+          "submitted_at": null
+        },
+        {
+          "name": "QuietTLD",
+          "host": "quiettld.com",
+          "says_of_itself": "Operated by QuietTLD (Panama)",
+          "submitted_at": null
+        },
+        {
+          "name": "TLDCompass",
+          "host": "tldcompass.com",
+          "says_of_itself": "Operated by TLDCompass (Panama)",
+          "submitted_at": null
+        },
+        {
+          "name": "DotFerry",
+          "host": "dotferry.com",
+          "says_of_itself": "Operated by DotFerry (Panama)",
+          "submitted_at": null
+        },
+        {
+          "name": "RackVerdict",
+          "host": "rackverdict.com",
+          "says_of_itself": "A list of offshore services",
+          "submitted_at": null
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2026-12-08T17:52:56Z",
+          "text": "Seven of the domains are registered within two minutes: SatsRack, CloakVPS, DiskHarbor, RackSurge, QuietTLD, TLDCompass, DotFerry; RackVerdict follows at 17:54:47."
+        },
+        {
+          "at": "2026-12-09T12:39:29Z",
+          "text": "tidekvm.com is registered."
+        },
+        {
+          "at": "2026-12-13T05:45:39Z",
+          "text": "bordervps.com is registered."
+        },
+        {
+          "at": "2026-12-14T04:11:53Z",
+          "text": "forgekvm.com is registered."
+        },
+        {
+          "at": "2026-12-16",
+          "text": "We list RackSurge and TLDCompass, found through another directory. Their pages here already say that they share a contact mailbox."
+        },
+        {
+          "at": "2026-12-20T11:10:21Z",
+          "text": "ForgeKVM and BorderVPS are sent to us one second apart."
+        },
+        {
+          "at": "2026-12-21T02:43:46Z",
+          "text": "CloakVPS is sent to us."
+        },
+        {
+          "at": "2026-12-21T13:20:26Z",
+          "text": "We put the three submissions on hold until 21 March 2027 or a test purchase."
+        },
+        {
+          "at": "2026-12-22",
+          "text": "We find the other eight sites at the same IP address and open this entry. RackSurge and TLDCompass stay listed, and ForgeKVM and BorderVPS are listed, each with a mark that links here. CloakVPS waits until its orders open."
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "All eleven sites answer from one IP address, 94.198.190.161, and use the same pair of name servers.",
+          "quote": null,
+          "url": null,
+          "host": null,
+          "checked": "2026-12-22",
+          "note": "DNS records read on 22 December 2026."
+        },
+        {
+          "claim": "A script on cloakvps.com names nine of the sites. ForgeKVM and BorderVPS are not in it.",
+          "quote": null,
+          "url": "https://cloakvps.com/network-links.js",
+          "host": "cloakvps.com",
+          "checked": "2026-12-22",
+          "note": "CloakVPS, SatsRack, TideKVM, DiskHarbor, RackSurge, QuietTLD, TLDCompass, DotFerry and RackVerdict."
+        },
+        {
+          "claim": "CloakVPS says openly that it is one of five sites of one editor. Its script names nine. On the pages we read, none of the seven other shops says that it belongs to a network.",
+          "quote": "It is one of five sites published by the same editor",
+          "url": "https://cloakvps.com/about/",
+          "host": "cloakvps.com",
+          "checked": "2026-12-22",
+          "note": "Each of the seven shops names itself as the operator, for example «RackSurge is operated by RackSurge (Panama)»."
+        },
+        {
+          "claim": "RackVerdict says it is not affiliated with the sites it lists. It marks five shops at its own IP address as verified.",
+          "quote": "RackVerdict is not affiliated with any of the listed websites",
+          "url": "https://rackverdict.com/about/",
+          "host": "rackverdict.com",
+          "checked": "2026-12-22",
+          "note": "Marked verified at this address: SatsRack, CloakVPS, DiskHarbor, RackSurge and TideKVM. 19 other rows of its list are marked verified too."
+        },
+        {
+          "claim": "SatsRack shows prices checked on 3 November 2026. Its domain was registered on 8 December.",
+          "quote": "Prices checked 3 November 2026",
+          "url": "https://satsrack.com/",
+          "host": "satsrack.com",
+          "checked": "2026-12-22",
+          "note": null
+        },
+        {
+          "claim": "RackSurge shows a price survey of 30 October 2026. Its domain was registered on 8 December.",
+          "quote": "Prices surveyed across 10 hosts, 30 October 2026",
+          "url": "https://racksurge.com/",
+          "host": "racksurge.com",
+          "checked": "2026-12-22",
+          "note": null
+        },
+        {
+          "claim": "ForgeKVM shows its own survey of 16 November 2026. Its domain was registered on 14 December.",
+          "quote": "ForgeKVM's survey of 16 November 2026",
+          "url": "https://forgekvm.com/",
+          "host": "forgekvm.com",
+          "checked": "2026-12-22",
+          "note": null
+        },
+        {
+          "claim": "Are the two entries on this page connected? We cannot say. bordervps.com was registered between neon-vps.com and starsea-vps.cloud on the same morning at the same registrar.",
+          "quote": null,
+          "url": null,
+          "host": null,
+          "checked": "2026-12-22",
+          "note": "Both groups host at FlokiNET, as many unrelated privacy hosts and resellers do, so we do not count that as a sign. We found no shared counter, page text, address or contact between the two groups."
+        }
+      ],
+      "not_known": "We did not buy from these sites and know of no customer who lost money. They may be resellers or affiliates that are just starting; several brands are common and legal. The tie of ForgeKVM and BorderVPS is thinner: the same IP address and name servers, sent to us one second apart, but another registrar, later dates and no place in the CloakVPS script. An IP address can be shared by unrelated customers of one host. What we miss is a clear word to buyers that the shops and the list that recommends them belong together.",
+      "operator_reply": null,
+      "html_url": "https://nokychub.com/caution#case-cloakvps-network",
+      "notice": "Indirect signs, not proof. The sites may be new projects, resellers or affiliates."
+    },
+    {
+      "title": "Nine hosting sites sent to us in one day, and a catalogue that ranks them first",
+      "slug": "huldra-nodedex-network",
+      "label": "needs attention",
+      "opened_at": "2026-12-22",
+      "updated_at": "2026-12-22T17:45:43Z",
+      "summary": "On 21 December 2026 nine hosting sites were sent to us as separate services, all with the same contact address. Eight of them load the same visitor counter from the HULDRA domain. Four give network or tax numbers that public registers show under another name or as invalid. A provider catalogue at the same IP address as four of the sites, with the same counter, ranks several of them at the top.",
+      "sites": [
+        {
+          "name": "HULDRA",
+          "host": "huldra.online",
+          "says_of_itself": "Huldra Hosting ehf., Iceland, «since 2009»",
+          "submitted_at": "2026-12-21T14:43:15Z"
+        },
+        {
+          "name": "SKJUL",
+          "host": "skjul.online",
+          "says_of_itself": "Skjul AB, Sweden, «since 2016»",
+          "submitted_at": "2026-12-21T14:43:22Z"
+        },
+        {
+          "name": "PORTLINE",
+          "host": "portline.online",
+          "says_of_itself": "Portline Hosting B.V., Netherlands, «since 2013»",
+          "submitted_at": "2026-12-21T14:43:29Z"
+        },
+        {
+          "name": "VEILNET",
+          "host": "veilnet.online",
+          "says_of_itself": "VeilNet LLC, United States, «since 2020»",
+          "submitted_at": "2026-12-21T14:43:39Z"
+        },
+        {
+          "name": "SVARTFJELL",
+          "host": "svartfjell.com",
+          "says_of_itself": "Managed hosting paid in crypto",
+          "submitted_at": "2026-12-21T16:00:49Z"
+        },
+        {
+          "name": "RACKMOOR",
+          "host": "rackmoor.com",
+          "says_of_itself": "An Icelandic private limited company",
+          "submitted_at": "2026-12-21T16:00:56Z"
+        },
+        {
+          "name": "NEON//VPS",
+          "host": "neon-vps.com",
+          "says_of_itself": "VPS paid in crypto",
+          "submitted_at": "2026-12-21T16:01:17Z"
+        },
+        {
+          "name": "STARSEA",
+          "host": "starsea-vps.cloud",
+          "says_of_itself": "VPS paid in crypto",
+          "submitted_at": "2026-12-21T17:05:34Z"
+        },
+        {
+          "name": "GPU-VPS",
+          "host": "gpu-vps.cloud",
+          "says_of_itself": "GPU servers and VPS paid in crypto",
+          "submitted_at": "2026-12-21T17:05:41Z"
+        },
+        {
+          "name": "Rackfjell",
+          "host": "rackfjell.com",
+          "says_of_itself": "Offshore hosting paid in crypto",
+          "submitted_at": null
+        },
+        {
+          "name": "NODEDEX",
+          "host": "nodedex.online",
+          "says_of_itself": "A ranked catalogue of hosting providers; not sent to us",
+          "submitted_at": null
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2022-03-09",
+          "text": "The web archive has a copy of the huldra.online domain that shows a Spanish CBD shop."
+        },
+        {
+          "at": "2026-11-26",
+          "text": "svartfjell.com is registered."
+        },
+        {
+          "at": "2026-12-08T13:34:38Z",
+          "text": "rackfjell.com is registered; rackmoor.com follows at 13:35:24."
+        },
+        {
+          "at": "2026-12-13T04:58:59Z",
+          "text": "neon-vps.com is registered."
+        },
+        {
+          "at": "2026-12-13T05:57:32Z",
+          "text": "starsea-vps.cloud is registered, and gpu-vps.cloud one second later."
+        },
+        {
+          "at": "2026-12-14T02:09:34Z",
+          "text": "The TLS certificates that huldra.online, skjul.online, portline.online, veilnet.online and nodedex.online use on 22 December start one after another within 66 seconds."
+        },
+        {
+          "at": "2026-12-17",
+          "text": "We list Rackfjell, found through our own research. We did not see the link then."
+        },
+        {
+          "at": "2026-12-21T14:43:15Z",
+          "text": "HULDRA, SKJUL, PORTLINE and VEILNET are sent to us within 24 seconds."
+        },
+        {
+          "at": "2026-12-21T16:00:49Z",
+          "text": "SVARTFJELL, RACKMOOR and NEON//VPS are sent to us within 28 seconds."
+        },
+        {
+          "at": "2026-12-21T17:05:34Z",
+          "text": "STARSEA and GPU-VPS are sent to us within 7 seconds."
+        },
+        {
+          "at": "2026-12-22",
+          "text": "We compare the sites and do not list them. SVARTFJELL is on hold until 22 January 2027. Rackfjell stays listed with a mark that links here."
+        }
+      ],
+      "evidence": [
+        {
+          "claim": "All nine submissions gave the same contact address.",
+          "quote": null,
+          "url": null,
+          "host": null,
+          "checked": "2026-12-22",
+          "note": "From our own submission records. We do not publish the address."
+        },
+        {
+          "claim": "Eight of the nine sites load the same visitor counter, stats.huldra.online.",
+          "quote": null,
+          "url": "https://neon-vps.com/",
+          "host": "neon-vps.com",
+          "checked": "2026-12-22",
+          "note": "In the page source of all of them except svartfjell.com."
+        },
+        {
+          "claim": "RACKMOOR, NEON//VPS, STARSEA and GPU-VPS print a «Network» line that names Huldra, Skjul, Portline, VeilNet and the NODEDEX catalogue.",
+          "quote": "Network · Huldra · Skjul · Portline · VeilNet · NODEDEX catalogue",
+          "url": "https://rackmoor.com/",
+          "host": "rackmoor.com",
+          "checked": "2026-12-22",
+          "note": null
+        },
+        {
+          "claim": "Rackfjell, which we listed on 17 December, loads the same visitor counter and links to the same network. Its domain was registered 46 seconds before rackmoor.com.",
+          "quote": null,
+          "url": "https://rackfjell.com/",
+          "host": "rackfjell.com",
+          "checked": "2026-12-22",
+          "note": "We found this when we searched our own catalogue for sites of this group. NODEDEX ranks it fifth."
+        },
+        {
+          "claim": "HULDRA, SKJUL, PORTLINE, VEILNET and the NODEDEX catalogue answer from one IP address, 185.219.128.223.",
+          "quote": null,
+          "url": null,
+          "host": null,
+          "checked": "2026-12-22",
+          "note": "DNS records read on 22 December 2026. The other sites are behind Cloudflare, which hides their server. A shared address alone proves little; here it comes with the points above."
+        },
+        {
+          "claim": "NODEDEX says its ranking cannot be bought. Its first four places are Huldra, Svartfjell, Rackmoor and Skjul.",
+          "quote": "Providers cannot buy a position; they can buy a labelled placement block.",
+          "url": "https://nodedex.online/providers/",
+          "host": "nodedex.online",
+          "checked": "2026-12-22",
+          "note": "We saw no statement on the pages we read that it shares an IP address or a visitor counter with sites it ranks."
+        },
+        {
+          "claim": "HULDRA prints AS201915 as its network number. The RIPE register has it under another company.",
+          "quote": null,
+          "url": "https://stat.ripe.net/AS201915",
+          "host": "stat.ripe.net",
+          "checked": "2026-12-22",
+          "note": "Holder shown there: Virtual Telecom sp. z o.o., Poland. HULDRA's claim is on huldra.online/about/."
+        },
+        {
+          "claim": "SKJUL prints AS206728 as its network number. The RIPE register has it under another company.",
+          "quote": null,
+          "url": "https://stat.ripe.net/AS206728",
+          "host": "stat.ripe.net",
+          "checked": "2026-12-22",
+          "note": "Holder shown there: Media Land LLC. SKJUL's claim is on skjul.online/about/."
+        },
+        {
+          "claim": "VEILNET prints AS397690 as its network number. The register has it under another company.",
+          "quote": null,
+          "url": "https://stat.ripe.net/AS397690",
+          "host": "stat.ripe.net",
+          "checked": "2026-12-22",
+          "note": "Holder shown there: 1A Smart Start LLC. VEILNET's claim is on veilnet.online/about/."
+        },
+        {
+          "claim": "PORTLINE prints a Dutch VAT number that the EU register gives to a different business.",
+          "quote": "VAT NL864219003B01",
+          "url": "https://portline.online/about/",
+          "host": "portline.online",
+          "checked": "2026-12-22",
+          "note": "Checked in the EU VAT register (VIES) on 22 December 2026."
+        },
+        {
+          "claim": "SKJUL prints a Swedish VAT number that the EU register calls invalid.",
+          "quote": "VAT SE559214773101",
+          "url": "https://skjul.online/about/",
+          "host": "skjul.online",
+          "checked": "2026-12-22",
+          "note": "Checked in the EU VAT register (VIES) on 22 December 2026."
+        },
+        {
+          "claim": "HULDRA says it has run since 2009. A copy of its domain from March 2022 shows a CBD shop.",
+          "quote": "Tienda de CBD Online",
+          "url": "https://web.archive.org/web/20220309093111/huldra.online/",
+          "host": "web.archive.org",
+          "checked": "2026-12-22",
+          "note": "A company can be older than its domain; we found nothing that shows it here."
+        },
+        {
+          "claim": "NEON//VPS says it uses no analytics provider and no CDN. The page loads the shared counter and is served through Cloudflare.",
+          "quote": "There is no other third party: no analytics provider, no CDN in front of this site",
+          "url": "https://neon-vps.com/privacy.html",
+          "host": "neon-vps.com",
+          "checked": "2026-12-22",
+          "note": null
+        },
+        {
+          "claim": "RACKMOOR calls itself Icelandic; the NODEDEX catalogue lists it as a Dutch company.",
+          "quote": "An Icelandic private limited company",
+          "url": "https://rackmoor.com/about/",
+          "host": "rackmoor.com",
+          "checked": "2026-12-22",
+          "note": "NODEDEX prints «Rackmoor B.V.», Netherlands."
+        }
+      ],
+      "not_known": "We did not order a server, so we cannot say whether these sites deliver what they sell. We know of no customer who lost money. They may be new projects, resellers or affiliates that are just starting, and one operator may run several brands honestly if buyers are told. SVARTFJELL is here only because of the shared contact address and its place in NODEDEX; we saw no shared counter and no false company detail there.",
+      "operator_reply": null,
+      "html_url": "https://nokychub.com/caution#case-huldra-nodedex-network",
+      "notice": "Indirect signs, not proof. The sites may be new projects, resellers or affiliates."
+    }
+  ]
+}

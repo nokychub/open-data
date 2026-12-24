@@ -1,0 +1,203 @@
+{
+  "generated": "2026-12-23T23:01:27Z",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "nokychub.com",
+  "license_scope": "The licence covers our own data and text; quotes from services' terms remain their owners' and are quoted for reference.",
+  "count": 7,
+  "scams": [
+    {
+      "name": "BTC Mints",
+      "slug": "btc-mints",
+      "category": "goods",
+      "kind": "marked",
+      "kind_label": "Marked as scam",
+      "reported_at": "2026-12-13",
+      "reported_domains": [
+        "btcmints.com"
+      ],
+      "summary": "Monerica marks this bullion shop as a scam because of missing references and products its supplier does not sell. No buyer report is shown there. Opinions differ: XMRList lists it as Verified.",
+      "service_reply": null,
+      "sources": [
+        {
+          "url": "https://monerica.com/site/btc-mints",
+          "host": "monerica.com",
+          "says": "Status: Scam. No references, lists products its reseller site does not have",
+          "checked": "2026-12-21"
+        }
+      ],
+      "html_url": "https://nokychub.com/scams#case-btc-mints",
+      "notice": "Reported by the linked sources, not tested by us."
+    },
+    {
+      "name": "ByFiswap",
+      "slug": "byfiswap",
+      "category": "swaps",
+      "kind": "withheld_funds",
+      "kind_label": "Funds withheld",
+      "reported_at": "2026-12-10",
+      "reported_domains": [
+        "byfiswap.io"
+      ],
+      "summary": "A user reports that a paid USDT to BTC order of about $30 was not paid out and support stayed silent for hours. The site was less than two weeks old at the time.",
+      "service_reply": "The operator answered on Monerica that all orders from one network were held during an abuse attack, called holding this order a mistake and apologised.",
+      "sources": [
+        {
+          "url": "https://monerica.com/site/byfiswap",
+          "host": "monerica.com",
+          "says": "Status: Scam. Failed swap reported, user still not contacted",
+          "checked": "2026-12-21"
+        }
+      ],
+      "html_url": "https://nokychub.com/scams#case-byfiswap",
+      "notice": "Reported by the linked sources, not tested by us."
+    },
+    {
+      "name": "Top Up Balance",
+      "slug": "topup-balance",
+      "category": "gift-cards",
+      "kind": "not_delivered",
+      "kind_label": "Not delivered",
+      "reported_at": "2026-10-18",
+      "reported_domains": [
+        "topup-balance.com"
+      ],
+      "summary": "MoneroDir warns that several reports say this gift card and top-up shop took payments without delivering. The date is the last update of that warning; the reports themselves are not linked there.",
+      "service_reply": null,
+      "sources": [
+        {
+          "url": "https://monerodir.com/listing/top-up-balance",
+          "host": "monerodir.com",
+          "says": "Scam warning: multiple reports say it took funds without delivering",
+          "checked": "2026-12-21"
+        }
+      ],
+      "html_url": "https://nokychub.com/scams#case-topup-balance",
+      "notice": "Reported by the linked sources, not tested by us."
+    },
+    {
+      "name": "KycNot.cc",
+      "slug": "kycnot-cc",
+      "category": "swaps",
+      "kind": "theft",
+      "kind_label": "Theft reported",
+      "reported_at": "2026-10-12",
+      "reported_domains": [
+        "kycnot.cc"
+      ],
+      "summary": "A user reports losing about $5,000 in USDT in a swap that was never completed. The domain looks like kycnot.me, which says it is not affiliated. Opinions differ: Monerica and XMRList list the service without a warning.",
+      "service_reply": null,
+      "sources": [
+        {
+          "url": "https://nokycswap.me/scams/#kycnot-cc",
+          "host": "nokycswap.me",
+          "says": "Likely theft: about $5,000 in USDT not recovered",
+          "checked": "2026-12-21"
+        }
+      ],
+      "html_url": "https://nokychub.com/scams#case-kycnot-cc",
+      "notice": "Reported by the linked sources, not tested by us."
+    },
+    {
+      "name": "CryptoCard",
+      "slug": "cryptocard",
+      "category": "cards",
+      "kind": "withheld_funds",
+      "kind_label": "Funds withheld",
+      "reported_at": "2026-09-22",
+      "reported_domains": [
+        "cryptocard.net"
+      ],
+      "summary": "A user reports that a confirmed Monero deposit was never credited to the card, stayed «under review» and later disappeared from the account page.",
+      "service_reply": null,
+      "sources": [
+        {
+          "url": "https://monerica.com/site/cryptocard",
+          "host": "monerica.com",
+          "says": "Status: Scam. Two reviews marked «Funds held», both by the same user",
+          "checked": "2026-12-21"
+        },
+        {
+          "url": "https://xmrlist.com/site/cryptocard",
+          "host": "xmrlist.com",
+          "says": "Status: Questionable, grade D",
+          "checked": "2026-12-21"
+        },
+        {
+          "url": "https://monerodir.com/listing/cryptocard",
+          "host": "monerodir.com",
+          "says": "Status: Questionable",
+          "checked": "2026-12-21"
+        }
+      ],
+      "html_url": "https://nokychub.com/scams#case-cryptocard",
+      "notice": "Reported by the linked sources, not tested by us."
+    },
+    {
+      "name": "GhostSwap",
+      "slug": "ghostswap",
+      "category": "swaps",
+      "kind": "withheld_funds",
+      "kind_label": "Funds withheld",
+      "reported_at": "2026-09-16",
+      "reported_domains": [
+        "ghostswap.io"
+      ],
+      "summary": "Users report withheld swaps. The nokycswap.me registry counts 20.5 ETH since May 2026, with on-chain records, and says it was not refunded. Opinions differ: Monerica lists the service as Verified.",
+      "service_reply": null,
+      "sources": [
+        {
+          "url": "https://nokycswap.me/scams/#ghostswap",
+          "host": "nokycswap.me",
+          "says": "Likely withheld funds: 20.5 ETH, about $54,538 not recovered",
+          "checked": "2026-12-21"
+        },
+        {
+          "url": "https://xmrlist.com/site/ghostswap",
+          "host": "xmrlist.com",
+          "says": "Status: Questionable, grade D",
+          "checked": "2026-12-21"
+        },
+        {
+          "url": "https://monerodir.com/listing/ghostswap",
+          "host": "monerodir.com",
+          "says": "Status: Questionable",
+          "checked": "2026-12-21"
+        }
+      ],
+      "html_url": "https://nokychub.com/scams#case-ghostswap",
+      "notice": "Reported by the linked sources, not tested by us."
+    },
+    {
+      "name": "Crypton.sh",
+      "slug": "crypton-sh",
+      "category": "esim-sms",
+      "kind": "not_delivered",
+      "kind_label": "Not delivered",
+      "reported_at": "2026-02-21",
+      "reported_domains": [
+        "crypton.sh"
+      ],
+      "summary": "A buyer reports that a paid SMS verification did not work and that the refund request was left without an answer.",
+      "service_reply": null,
+      "sources": [
+        {
+          "url": "https://monerica.com/site/crypton-sh",
+          "host": "monerica.com",
+          "says": "Status: Scam. Support not responding to order issue",
+          "checked": "2026-12-21"
+        },
+        {
+          "url": "https://xmrlist.com/site/crypton-sh",
+          "host": "xmrlist.com",
+          "says": "Status: Questionable, grade D",
+          "checked": "2026-12-21"
+        }
+      ],
+      "html_url": "https://nokychub.com/scams#case-crypton-sh",
+      "notice": "Reported by the linked sources, not tested by us."
+    }
+  ]
+}

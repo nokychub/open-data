@@ -1,0 +1,50 @@
+{
+  "generated": "2026-12-23T23:51:09Z",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "nokychub.com",
+  "license_scope": "The licence covers our own data and text; quotes from services' terms remain their owners' and are quoted for reference.",
+  "count": 2,
+  "delisted": [
+    {
+      "name": "LocalMonero / AgoraDesk",
+      "slug": "localmonero-agoradesk",
+      "category": "p2p",
+      "reason": "shut_down",
+      "date": "2024-11-07",
+      "summary": "Operators announced a wind-down on 7 May 2024; new trades disabled 14 May 2024; site taken down 7 Nov 2024. No reason beyond \"internal and external factors\".",
+      "was_kyc": null,
+      "sources": [
+        {
+          "url": "https://www.nobsbitcoin.com/agoradesk-localmonero-shutting-down/",
+          "checked": "2026-12-21"
+        },
+        {
+          "url": "https://en.bitcoin.it/wiki/AgoraDesk",
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "name": "Wasabi Wallet coordinator (zkSNACKs)",
+      "slug": "wasabi-wallet-coordinator-zksnacks",
+      "category": "wallets",
+      "reason": "shut_down",
+      "date": "2024-06-01",
+      "summary": "zkSNACKs shut down its coinjoin coordinator on 1 Jun 2024. The wallet itself still works and can use third-party coordinators.",
+      "was_kyc": null,
+      "sources": [
+        {
+          "url": "https://en.bitcoin.it/wiki/Wasabi_Wallet",
+          "checked": "2026-12-21"
+        },
+        {
+          "url": "https://cunicula.com/en/articles/wasabi-coinjoin-dead-coordinator-shutdown",
+          "checked": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}
