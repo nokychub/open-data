@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T12:49:25Z",
+  "generated": "2026-12-25T13:49:38Z",
   "license": {
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
@@ -3627,7 +3627,7 @@
       "name": "PayPerQ",
       "slug": "payperq",
       "category": "tools",
-      "kyc": "A",
+      "kyc": "B",
       "grade_preliminary": false,
       "software": false,
       "resource": false,
