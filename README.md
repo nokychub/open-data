@@ -4,6 +4,7 @@
 <a href="https://nokychub.com"><b>Directory</b></a> ·
 <a href="data/"><b>Data</b></a> ·
 <a href="weekly/"><b>Weekly report</b></a> ·
+<a href="insights/"><b>Stories</b></a> ·
 <a href="mcp/"><b>MCP server</b></a> ·
 <a href="https://nokychub.com/grading"><b>How we grade</b></a> ·
 <a href="https://nokychub.com/feed.xml"><b>RSS</b></a>
@@ -30,6 +31,7 @@ Grades and the order of listings are never for sale.
 | [`data/`](data/) | Scam reports, fake copies of services, cautions, delisted services and the whole list with grades, as JSON and CSV |
 | [`data/fake-copies-hosts.txt`](data/fake-copies-hosts.txt) | The fake copies as a block list in hosts format |
 | [`weekly/`](weekly/) | What changed in a week, and Monero compared with Zcash, with a chart |
+| [`insights/`](insights/) | Our stories about KYC and the small print, with exact quotes and no manners |
 | [`mcp/`](mcp/) | How to connect a client to `https://nokychub.com/mcp` |
 | [`tools/`](tools/) | The scripts that refresh the data and write the report |
 
