@@ -26,6 +26,8 @@
 0.0.0.0 www.stealtheex.io
 0.0.0.0 stealthexx.io
 0.0.0.0 www.stealthexx.io
+0.0.0.0 stealthhex.io
+0.0.0.0 www.stealthhex.io
 0.0.0.0 stealtthex.io
 0.0.0.0 www.stealtthex.io
 0.0.0.0 steealthex.io

@@ -1,13 +1,23 @@
 {
-  "generated": "2026-12-24T13:36:06Z",
+  "generated": "2026-12-26T13:02:38Z",
   "license": {
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "attribution": "nokychub.com",
   "license_scope": "The licence covers our own data and text; quotes from services' terms remain their owners' and are quoted for reference.",
-  "count": 18,
+  "count": 19,
   "fake_copies": [
+    {
+      "fake_domain": "stealthhex.io",
+      "imitates": {
+        "name": "StealthEX",
+        "slug": "stealthex",
+        "html_url": "https://nokychub.com/s/stealthex"
+      },
+      "first_seen": "2026-12-26",
+      "notice": "A fake copy, not the service. Do not open it; the real address is on our page of the service."
+    },
     {
       "fake_domain": "guarda-app.com",
       "imitates": {
