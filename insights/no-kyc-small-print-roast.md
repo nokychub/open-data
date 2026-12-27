@@ -94,6 +94,12 @@ The sober version of this story, with no roast and no fish, is our guide [What '
 
 _Counted on 25 December 2026 in our saved copies of 347 terms, policy and FAQ pages. Every quote links to the page it stands on. Services in this story did not pay to be in it, could not pay to stay out of it, and are welcome to tell us where we got it wrong. How the grades work: [/grading](<https://nokychub.com/grading>)._
 
+## Find us elsewhere
+
+[Nostr](<https://njump.me/npub1l7h7acnqzz6cd9vtkly6jd8p6m96p652rhpzrzkudx527tsc5cgsjtnvhx>) [SimpleX channel](<https://smp5.simplex.im/c#3wBf5EZnZp3Vy6qFUZejqBffqLDKCcMkF0rmMVrDeJU>) [SimpleX group](<https://smp5.simplex.im/g#yxwrwGWyWpqI2mCwFmOr1HiLg1vVMECFl54YTYaxzdI>) [Matrix room](<https://matrix.to/#/#nokychub:matrix.org>) [GitHub](<https://github.com/nokychub/open-data/tree/main/insights>)
+
+We never message first and never ask for a seed phrase.
+
 ---
 
 From [nokychub.com](https://nokychub.com/insights/no-kyc-small-print-roast), licence CC BY 4.0. Quotes belong to the services they come from. [All stories](README.md)
