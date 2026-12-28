@@ -4,6 +4,7 @@ Once a week: what changed in the directory and how Monero and Zcash compare. Eve
 
 ## Reports
 
+- [Week to 27 December 2026](2026-12-27.md)
 - [Up to 23 December 2026](2026-12-23.md)
 
 ## Raw numbers
