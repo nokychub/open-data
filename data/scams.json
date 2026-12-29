@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T23:01:27Z",
+  "generated": "2026-12-29T15:08:13Z",
   "license": {
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
@@ -25,7 +25,7 @@
           "url": "https://monerica.com/site/btc-mints",
           "host": "monerica.com",
           "says": "Status: Scam. No references, lists products its reseller site does not have",
-          "checked": "2026-12-21"
+          "checked": "2026-12-28"
         }
       ],
       "html_url": "https://nokychub.com/scams#case-btc-mints",
@@ -48,7 +48,7 @@
           "url": "https://monerica.com/site/byfiswap",
           "host": "monerica.com",
           "says": "Status: Scam. Failed swap reported, user still not contacted",
-          "checked": "2026-12-21"
+          "checked": "2026-12-28"
         }
       ],
       "html_url": "https://nokychub.com/scams#case-byfiswap",
@@ -71,7 +71,7 @@
           "url": "https://monerodir.com/listing/top-up-balance",
           "host": "monerodir.com",
           "says": "Scam warning: multiple reports say it took funds without delivering",
-          "checked": "2026-12-21"
+          "checked": "2026-12-28"
         }
       ],
       "html_url": "https://nokychub.com/scams#case-topup-balance",
@@ -94,7 +94,7 @@
           "url": "https://nokycswap.me/scams/#kycnot-cc",
           "host": "nokycswap.me",
           "says": "Likely theft: about $5,000 in USDT not recovered",
-          "checked": "2026-12-21"
+          "checked": "2026-12-28"
         }
       ],
       "html_url": "https://nokychub.com/scams#case-kycnot-cc",
@@ -117,19 +117,19 @@
           "url": "https://monerica.com/site/cryptocard",
           "host": "monerica.com",
           "says": "Status: Scam. Two reviews marked «Funds held», both by the same user",
-          "checked": "2026-12-21"
+          "checked": "2026-12-28"
         },
         {
           "url": "https://xmrlist.com/site/cryptocard",
           "host": "xmrlist.com",
           "says": "Status: Questionable, grade D",
-          "checked": "2026-12-21"
+          "checked": "2026-12-28"
         },
         {
           "url": "https://monerodir.com/listing/cryptocard",
           "host": "monerodir.com",
           "says": "Status: Questionable",
-          "checked": "2026-12-21"
+          "checked": "2026-12-28"
         }
       ],
       "html_url": "https://nokychub.com/scams#case-cryptocard",
@@ -152,19 +152,19 @@
           "url": "https://nokycswap.me/scams/#ghostswap",
           "host": "nokycswap.me",
           "says": "Likely withheld funds: 20.5 ETH, about $54,538 not recovered",
-          "checked": "2026-12-21"
+          "checked": "2026-12-28"
         },
         {
           "url": "https://xmrlist.com/site/ghostswap",
           "host": "xmrlist.com",
           "says": "Status: Questionable, grade D",
-          "checked": "2026-12-21"
+          "checked": "2026-12-28"
         },
         {
           "url": "https://monerodir.com/listing/ghostswap",
           "host": "monerodir.com",
           "says": "Status: Questionable",
-          "checked": "2026-12-21"
+          "checked": "2026-12-28"
         }
       ],
       "html_url": "https://nokychub.com/scams#case-ghostswap",
@@ -187,13 +187,13 @@
           "url": "https://monerica.com/site/crypton-sh",
           "host": "monerica.com",
           "says": "Status: Scam. Support not responding to order issue",
-          "checked": "2026-12-21"
+          "checked": "2026-12-28"
         },
         {
           "url": "https://xmrlist.com/site/crypton-sh",
           "host": "xmrlist.com",
           "says": "Status: Questionable, grade D",
-          "checked": "2026-12-21"
+          "checked": "2026-12-28"
         }
       ],
       "html_url": "https://nokychub.com/scams#case-crypton-sh",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T23:51:09Z",
+  "generated": "2026-12-29T15:19:44Z",
   "license": {
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
@@ -19,11 +19,11 @@
       "sources": [
         {
           "url": "https://www.nobsbitcoin.com/agoradesk-localmonero-shutting-down/",
-          "checked": "2026-12-21"
+          "checked": "2026-12-28"
         },
         {
           "url": "https://en.bitcoin.it/wiki/AgoraDesk",
-          "checked": "2026-12-21"
+          "checked": "2026-12-28"
         }
       ]
     },
@@ -38,11 +38,11 @@
       "sources": [
         {
           "url": "https://en.bitcoin.it/wiki/Wasabi_Wallet",
-          "checked": "2026-12-21"
+          "checked": "2026-12-28"
         },
         {
           "url": "https://cunicula.com/en/articles/wasabi-coinjoin-dead-coordinator-shutdown",
-          "checked": "2026-12-21"
+          "checked": "2026-12-28"
         }
       ]
     }
