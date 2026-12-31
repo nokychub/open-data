@@ -11,7 +11,7 @@ import csv, io, json, os, re, subprocess, sys
 
 API = "https://nokychub.com/api/v1/"
 DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
-LISTS = {"scams": 1, "cautions": 0, "delisted": 1, "services": 50, "fake-copies": 1}  # file: fewest entries we accept
+LISTS = {"scams": 1, "cautions": 0, "delisted": 1, "services": 50, "fake-copies": 1, "open-data-scams": 0}  # file: fewest entries we accept
 
 
 def fetch(name, proxy):
@@ -31,7 +31,7 @@ def main():
     out = {}
     for name, least in LISTS.items():
         doc = json.loads(fetch(name + ".json", proxy))
-        rows = doc.get(name.replace("-", "_"))
+        rows = doc.get("records" if name == "open-data-scams" else name.replace("-", "_"))
         if not isinstance(rows, list) or len(rows) < least or doc.get("count") != len(rows):
             sys.exit(f"{name}.json looks wrong, nothing was changed")
         path = os.path.join(DATA, name + ".json")
