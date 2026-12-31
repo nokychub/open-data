@@ -4,7 +4,7 @@
 
 We keep copies of the terms, policies and FAQs of 115 services in our directory, about 750,000 words. 36 of them reserve something at their "sole discretion". Here are the best lines, read out loud, with the grades.
 
-nokychub · 25 Dec 2026 · updated 26 Dec 2026 · 6 min read · \#NotEvenYourAge \#nokychub \#smallprint
+nokychub · 25 Dec 2026 · updated 26 Dec 2026 · 6 min read · [\#NotEvenYourAge](<https://nokychub.com/insights>) [\#nokychub](<https://nokychub.com/>) [\#smallprint](<https://nokychub.com/stats/terms>)
 
 "No KYC" is the "just one drink" of the internet.
 
@@ -96,9 +96,11 @@ _Counted on 25 December 2026 in our saved copies of 347 terms, policy and FAQ pa
 
 ## Find us elsewhere
 
-[Nostr](<https://njump.me/npub1l7h7acnqzz6cd9vtkly6jd8p6m96p652rhpzrzkudx527tsc5cgsjtnvhx>) [SimpleX channel](<https://smp5.simplex.im/c#3wBf5EZnZp3Vy6qFUZejqBffqLDKCcMkF0rmMVrDeJU>) [SimpleX group](<https://smp5.simplex.im/g#yxwrwGWyWpqI2mCwFmOr1HiLg1vVMECFl54YTYaxzdI>) [Matrix room](<https://matrix.to/#/#nokychub:matrix.org>) [GitHub](<https://github.com/nokychub/open-data/tree/main/insights>)
+[Nostr](<https://primal.net/p/npub1l7h7acnqzz6cd9vtkly6jd8p6m96p652rhpzrzkudx527tsc5cgsjtnvhx>) [SimpleX channel](<https://smp5.simplex.im/c#3wBf5EZnZp3Vy6qFUZejqBffqLDKCcMkF0rmMVrDeJU>) [SimpleX group](<https://smp5.simplex.im/g#yxwrwGWyWpqI2mCwFmOr1HiLg1vVMECFl54YTYaxzdI>) [Matrix room](<https://matrix.to/#/#nokychub:matrix.org>) [GitHub](<https://github.com/nokychub/open-data>)
 
 We never message first and never ask for a seed phrase.
+
+[\#NotEvenYourAge](<https://nokychub.com/insights>) [\#nokychub](<https://nokychub.com/>)
 
 ---
 
