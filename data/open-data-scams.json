@@ -1,0 +1,1489 @@
+{
+  "notice": "Read automatically from the open data of other sites. Not checked by us; each row names its source. Some rows are incidents such as a hack, not scams.",
+  "sources": [
+    {
+      "name": "xmr.club",
+      "url": "https://xmr.club/",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "XMRList",
+      "url": "https://xmrlist.com/",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "nokycswap.me",
+      "url": "https://nokycswap.me/scams/",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "generated": "2026-12-31T21:11:32Z",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution": "nokychub.com",
+  "license_scope": "The licence covers our own data and text; quotes from services' terms remain their owners' and are quoted for reference.",
+  "count": 104,
+  "records": [
+    {
+      "domain": "pablo.cash",
+      "name": "Pablo.Cash",
+      "kind": "incident",
+      "source": {
+        "name": "xmr.club",
+        "url": "https://xmr.club/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmr.club/exchanges/pablo-cash",
+      "date": "2026-12-17",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "pablo.cash",
+      "name": "Pablo.Cash",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/pablo-cash",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "pablo.cash",
+      "name": "Pablo Cash",
+      "kind": "exit scam",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#pablo-cash",
+      "date": "2026-12-19",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "0trace.io",
+      "name": "0trace",
+      "kind": "incident",
+      "source": {
+        "name": "xmr.club",
+        "url": "https://xmr.club/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmr.club/exchanges/0trace",
+      "date": "2026-11-05",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "0trace.io",
+      "name": "0trace",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/0trace",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "0trace.io",
+      "name": "0trace",
+      "kind": "exit scam",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#0trace",
+      "date": "2026-12-08",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "0trace.top",
+      "name": "0trace",
+      "kind": "exit scam",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#0trace",
+      "date": "2026-12-08",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "wagyu.xyz",
+      "name": "Wagyu",
+      "kind": "incident",
+      "source": {
+        "name": "xmr.club",
+        "url": "https://xmr.club/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmr.club/exchanges/wagyu",
+      "date": "2026-10-27",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "silentnode.host",
+      "name": "Silent Node (silentnode.host)",
+      "kind": "exit scam",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#silent-node",
+      "date": "2026-10-25",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "app.silentnode.host",
+      "name": "Silent Node (silentnode.host)",
+      "kind": "exit scam",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#silent-node",
+      "date": "2026-10-25",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "xmrtab.com",
+      "name": "XMRtab (Monero Wallet · Standalone)",
+      "kind": "incident",
+      "source": {
+        "name": "xmr.club",
+        "url": "https://xmr.club/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmr.club/wallets/xmrtab",
+      "date": "2026-10-21",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "swapter.io",
+      "name": "Swapter",
+      "kind": "incident",
+      "source": {
+        "name": "xmr.club",
+        "url": "https://xmr.club/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmr.club/exchanges/swapter",
+      "date": "2026-09-25",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "elcapo.io",
+      "name": "El Capo",
+      "kind": "incident",
+      "source": {
+        "name": "xmr.club",
+        "url": "https://xmr.club/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmr.club/exchanges/el-capo",
+      "date": "2026-09-08",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "elcapo.io",
+      "name": "EL CAPO",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/el-capo",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "elcapo.io",
+      "name": "El Capo",
+      "kind": "exit scam",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#el-capo",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "xmrescrow.app",
+      "name": "XMR Escrow",
+      "kind": "incident",
+      "source": {
+        "name": "xmr.club",
+        "url": "https://xmr.club/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmr.club/tools/xmrescrow",
+      "date": "2026-08-04",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "openmonero.com",
+      "name": "OpenMonero",
+      "kind": "incident",
+      "source": {
+        "name": "xmr.club",
+        "url": "https://xmr.club/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmr.club/exchanges/openmonero",
+      "date": "2026-06-08",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "octoswap.io",
+      "name": "OctoSwap",
+      "kind": "incident",
+      "source": {
+        "name": "xmr.club",
+        "url": "https://xmr.club/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmr.club/exchanges/octoswap",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "neverkyc.com",
+      "name": "NEVERKYC.COM",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/neverkyc-com",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "allark.io",
+      "name": "AllArk",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/allark",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "anonrdp.com",
+      "name": "AnonRDP",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/anonrdp",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "swap.anonpay.org",
+      "name": "ANONSWAP",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/anonswap",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "bigone.com",
+      "name": "BigONE",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/bigone",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "bitpapa.com",
+      "name": "Bitpapa",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/bitpapa",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "blynex.com",
+      "name": "Blynex",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/blynex",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "cardtoshi.com",
+      "name": "Cardtoshi.com",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/cardtoshi-com",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "changer-man.top",
+      "name": "Changer-man",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/changer-man",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "cjs-cdkeys.com",
+      "name": "CJS CDKeys",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/cjs-cdkeys",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "coinloan.io",
+      "name": "CoinLoan",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/coinloan",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "crypto-luxury.io",
+      "name": "Crypto Luxury Store",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/crypto-luxury-store",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "cryptostamps.biz",
+      "name": "Cryptostamps",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/cryptostamps",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "easyccv.com",
+      "name": "EasyCCV",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/easyccv",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "fmfw.io",
+      "name": "FMFW.io",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/fmfw-io",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "fogswap.com",
+      "name": "FogSwap",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/fogswap",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "gamegram.com",
+      "name": "Gamegram.com",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/gamegram-com",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "grifhost.com",
+      "name": "GrifHost.com",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/grifhost-com",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "hammervm.com",
+      "name": "HammerVM LTD",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/hammervm-ltd",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "hitbtc.com",
+      "name": "HitBTC",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/hitbtc",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "hostry.com",
+      "name": "Hostry",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/hostry",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "ihostart.com",
+      "name": "iHostART.com",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/ihostart-com",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "incocard.com",
+      "name": "IncoCard.com",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/incocard-com",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "keys4coins.com",
+      "name": "Keys 4 Coins",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/keys-4-coins",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "kryptoez.com",
+      "name": "Kryptoez",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/kryptoez",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "mon3ro.com",
+      "name": "Mon3ro",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/mon3ro",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "monero.shopping",
+      "name": "monero.shopping",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/monero-shopping",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "monerosms.com",
+      "name": "MoneroSMS",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/monerosms",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "muteswap.com",
+      "name": "Mute Swap",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/mute-swap",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "nokyccard.net",
+      "name": "No KYC Card",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/no-kyc-card",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "nodata.pw",
+      "name": "NoData Hosting Solutions",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/nodata-hosting-solutions",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "en.ownspy.com",
+      "name": "OwnSpy",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/ownspy",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "oxapay.com",
+      "name": "OxaPay",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/oxapay",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "prepaidify.com",
+      "name": "Prepaidify",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/prepaidify",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "redmercuryvault.com",
+      "name": "Red Mercury Vault",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/red-mercury-vault",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "redflix.club",
+      "name": "Redflix",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/redflix",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "shifty.to",
+      "name": "Shifty",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/shifty",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "shroud.finance",
+      "name": "Shroud Finance",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/shroud-finance",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "simxl.com",
+      "name": "SimXL",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/simxl",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "textverified.com",
+      "name": "Textverified",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/textverified",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "xitswap.com",
+      "name": "Xitswap",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/xitswap",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "xmrcrash.xyz",
+      "name": "XMRCrash",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/xmrcrash",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "zerokyccard.com",
+      "name": "ZeroKycCard.com",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/zerokyccard-com",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "rockat-x.exchange",
+      "name": "rockat-x.exchange (look-alike of RocketX)",
+      "kind": "phishing clone",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#clone-rockat-x-exchange",
+      "date": "2026-12-24",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "featherswallet.net",
+      "name": "Fake Feather Wallet download sites",
+      "kind": "phishing clone",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#featherswallet-net",
+      "date": "2026-12-21",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "www-featherwallet.com",
+      "name": "Fake Feather Wallet download sites",
+      "kind": "phishing clone",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#featherswallet-net",
+      "date": "2026-12-21",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "featherwalllet.org",
+      "name": "Fake Feather Wallet download sites",
+      "kind": "phishing clone",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#featherswallet-net",
+      "date": "2026-12-21",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "featherwallet.com",
+      "name": "Fake Feather Wallet download sites",
+      "kind": "phishing clone",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#featherswallet-net",
+      "date": "2026-12-21",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "download-featherwallet.org",
+      "name": "Fake Feather Wallet download sites",
+      "kind": "phishing clone",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#featherswallet-net",
+      "date": "2026-12-21",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "kycnothanks.com",
+      "name": "Three «independent» no-KYC directories, one operator (kycnothanks.com, nokycdirectory.com, nokycindex.com)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#kycnothanks",
+      "date": "2026-12-13",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "nokycdirectory.com",
+      "name": "Three «independent» no-KYC directories, one operator (kycnothanks.com, nokycdirectory.com, nokycindex.com)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#kycnothanks",
+      "date": "2026-12-13",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "nokycindex.com",
+      "name": "Three «independent» no-KYC directories, one operator (kycnothanks.com, nokycdirectory.com, nokycindex.com)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#kycnothanks",
+      "date": "2026-12-13",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "coinomize-mixer.com",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "flash-mixer.com",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "mixerdream.pro",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "mixtum1.com",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "mixtura-mixer.com",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "mixy-mixer.com",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "thor-mixer.com",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "trustmixer.pro",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "whr-mixer.com",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "mixer-list.com",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "anonymixer.fun",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "mixero.fun",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "unijoin.run",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "coinomize.shop",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "unijoin.gold",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "bitcoin-mixers-list.com",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "top-crypto-mixers.com",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "mixeraggregator.com",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "whir.ltd",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "cryptomixer.cash",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "webmixer.site",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "yomix.buzz",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "mixero.site",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "cryptomixer.digital",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "anonymixer.app",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "mixtum.live",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "tornadomix.link",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "bestmixers.org",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "mixerslist.com",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "btcmixerslist.com",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "best-btc-mixers.com",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "mixero.pw",
+      "name": "Fake mixer directories and their clone mixers (one network)",
+      "kind": "impersonation",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#mixer-directory-network",
+      "date": "2026-11-10",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "changenow.my",
+      "name": "changenow.my (look-alike of ChangeNOW)",
+      "kind": "phishing clone",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#clone-changenow-my",
+      "date": "2026-11-09",
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "letsexchange.top",
+      "name": "letsexchange.top (look-alike of LetsExchange)",
+      "kind": "phishing clone",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#clone-letsexchange-top",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    }
+  ]
+}
