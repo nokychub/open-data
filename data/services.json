@@ -1,12 +1,12 @@
 {
-  "generated": "2027-01-01T01:09:25Z",
+  "generated": "2027-01-01T17:00:50Z",
   "license": {
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "attribution": "nokychub.com",
   "license_scope": "The licence covers our own data and text; quotes from services' terms remain their owners' and are quoted for reference.",
-  "count": 200,
+  "count": 199,
   "services": [
     {
       "name": "01Esim",
@@ -165,7 +165,7 @@
       "name": "AliBitress",
       "slug": "alibitress",
       "category": "goods",
-      "kyc": "A",
+      "kyc": "B",
       "grade_preliminary": false,
       "software": false,
       "resource": false,
@@ -6112,35 +6112,6 @@
         "monero"
       ],
       "zec": null,
-      "operator": null,
-      "caution": null
-    },
-    {
-      "name": "YWallet",
-      "slug": "ywallet",
-      "category": "wallets",
-      "kyc": null,
-      "grade_preliminary": false,
-      "software": true,
-      "resource": false,
-      "accepts": [
-        "ZEC"
-      ],
-      "payment_methods": [],
-      "onion": null,
-      "no_js": true,
-      "last_test": null,
-      "rating": null,
-      "sponsored": false,
-      "directory_marks": [],
-      "section": "zcash",
-      "sections": [
-        "zcash"
-      ],
-      "zec": {
-        "level": "unknown",
-        "source": null
-      },
       "operator": null,
       "caution": null
     },
