@@ -24,7 +24,7 @@ Read it aloud. You can hear the door slam and a car leaving with your records in
 
 Your website may be perfectly behaved. It may have flossed. It can still come home one evening and find its files on the lawn.
 
-Grade with us: C. If you would like a landlord with better manners, there is a whole street of them in [hosting](<https://nokychub.com/c/hosting>), and a guide for the move: [Rent a VPS or hosting without showing ID](<https://nokychub.com/guides/server-without-id>).
+Grade with us: C. If you would like a landlord with better manners, there is a whole street of them in [hosting](<https://nokychub.com/monero/c/hosting>), and a guide for the move: [Rent a VPS or hosting without showing ID](<https://nokychub.com/guides/server-without-id>).
 
 ## UnCard: the repo men
 
@@ -44,7 +44,7 @@ Routine. So is a colonoscopy, and people still like to hear about it before dinn
 
 The word is doing the work of four lawyers here. A rare check is something that happens to other people. A routine check sounds like something with a slot in the calendar and a mug with its name on it.
 
-Grade with us: C. Before you send anything to anyone in [swaps](<https://nokychub.com/c/swaps>), read [Check a swap service before you send](<https://nokychub.com/guides/check-a-swap-service>). If you are reading this after you sent it, take a breath and open [A swap service is holding your payment: what to do](<https://nokychub.com/guides/swap-held-your-funds>).
+Grade with us: C. Before you send anything to anyone in [swaps](<https://nokychub.com/monero/c/swaps>), read [Check a swap service before you send](<https://nokychub.com/guides/check-a-swap-service>). If you are reading this after you sent it, take a breath and open [A swap service is holding your payment: what to do](<https://nokychub.com/guides/swap-held-your-funds>).
 
 ## Coinsbee: the scented candle
 
@@ -64,7 +64,7 @@ The shop is called [Genghis](<https://nokychub.com/s/genghis>). What did you exp
 
 The next sentence promises a refund if it turns you down after you have paid, which is more than the original ever did.
 
-Grade with us: C, because the bank behind a prepaid card may ask who you are, even if the shop doesn't. The calmer shops are in [gift cards](<https://nokychub.com/c/gift-cards>), and the way through is in [Buy gift cards with Monero](<https://nokychub.com/guides/gift-cards-with-monero>).
+Grade with us: C, because the bank behind a prepaid card may ask who you are, even if the shop doesn't. The calmer shops are in [gift cards](<https://nokychub.com/monero/c/gift-cards>), and the way through is in [Buy gift cards with Monero](<https://nokychub.com/guides/gift-cards-with-monero>).
 
 ## The phrase of the evening
 
