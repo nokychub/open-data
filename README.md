@@ -2,6 +2,8 @@
 
 <p align="center">
 <a href="https://nokychub.com"><b>Directory</b></a> ·
+<a href="https://nokychub.com/monero"><b>Monero</b></a> ·
+<a href="https://nokychub.com/zcash"><b>Zcash</b></a> ·
 <a href="data/"><b>Data</b></a> ·
 <a href="weekly/"><b>Weekly report</b></a> ·
 <a href="insights/"><b>Stories</b></a> ·
