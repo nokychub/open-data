@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T13:49:38Z",
+  "generated": "2027-01-01T01:09:25Z",
   "license": {
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
@@ -32,6 +32,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -56,6 +59,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -86,6 +92,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -113,6 +122,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -138,6 +150,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://alchimex.io/swap/btc-to-zec"
@@ -171,6 +187,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -196,6 +215,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -208,7 +230,9 @@
       "grade_preliminary": false,
       "software": false,
       "resource": false,
-      "accepts": [],
+      "accepts": [
+        "XMR"
+      ],
       "payment_methods": [],
       "onion": null,
       "no_js": null,
@@ -217,6 +241,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -245,6 +272,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -267,7 +297,8 @@
         "LTC",
         "DOGE",
         "XRP",
-        "USDT"
+        "USDT",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": null,
@@ -277,6 +308,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -303,6 +338,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -336,6 +374,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -360,6 +401,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -393,6 +437,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -414,7 +462,8 @@
         "ETH",
         "LTC",
         "USDC",
-        "ZEC"
+        "ZEC",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": null,
@@ -424,6 +473,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -459,6 +512,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://blackcat.is/zcash-vpn"
@@ -487,6 +544,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -517,6 +578,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -547,6 +611,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": {
@@ -574,6 +641,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://brave.com/wallet/"
@@ -595,7 +665,8 @@
         "USDT",
         "LTC",
         "BCH",
-        "ZEC"
+        "ZEC",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": "bucketsix3dzbhftm6yt2u4vfcxwqwkxylfsgtjm66pd7kxekmmxupad.onion",
@@ -605,6 +676,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -642,6 +717,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://www.buttglass.com/faq/"
@@ -680,6 +759,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -709,6 +791,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -750,6 +836,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://docs.cakewallet.com/cryptos/zcash"
@@ -776,6 +866,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -807,6 +900,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -839,6 +936,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -859,7 +959,8 @@
         "USDT",
         "BCH",
         "FIRO",
-        "ZEC"
+        "ZEC",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": null,
@@ -869,6 +970,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -895,6 +1000,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://www.cipherpay.app/en/terms"
@@ -925,6 +1033,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -949,6 +1060,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -976,6 +1090,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -993,7 +1110,8 @@
       "resource": false,
       "accepts": [
         "XMR",
-        "BTC"
+        "BTC",
+        "ZEC"
       ],
       "payment_methods": [
         "card",
@@ -1006,7 +1124,14 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
-      "zec": null,
+      "sections": [
+        "monero",
+        "zcash"
+      ],
+      "zec": {
+        "level": "unknown",
+        "source": null
+      },
       "operator": null,
       "caution": null
     },
@@ -1020,7 +1145,8 @@
       "resource": false,
       "accepts": [
         "XMR",
-        "ZEC"
+        "ZEC",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": null,
@@ -1030,6 +1156,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -1045,7 +1175,9 @@
       "grade_preliminary": false,
       "software": false,
       "resource": false,
-      "accepts": [],
+      "accepts": [
+        "DASH"
+      ],
       "payment_methods": [],
       "onion": null,
       "no_js": true,
@@ -1054,6 +1186,7 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [],
       "zec": null,
       "operator": null,
       "caution": null
@@ -1077,6 +1210,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -1102,6 +1238,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://www.cryptofreedomlab.com/"
@@ -1136,6 +1276,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": {
         "name": "Secure Communications Global Ltd",
@@ -1168,6 +1311,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -1198,6 +1344,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": {
         "name": "Cypher",
@@ -1233,6 +1382,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": {
         "name": "Cypher",
@@ -1264,6 +1416,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -1290,6 +1445,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://www.devuan.org/os/donate"
@@ -1317,6 +1475,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -1343,6 +1504,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -1394,6 +1558,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -1421,6 +1589,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -1450,6 +1621,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://www.eff.org/pages/other-ways-give-and-donor-support"
@@ -1480,6 +1654,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://emeraldonion.org/donate/"
@@ -1520,6 +1698,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -1537,7 +1718,9 @@
         "BTC",
         "ETH",
         "LTC",
-        "USDT"
+        "USDT",
+        "ZEC",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": null,
@@ -1547,7 +1730,14 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
-      "zec": null,
+      "sections": [
+        "monero",
+        "zcash"
+      ],
+      "zec": {
+        "level": "shielded",
+        "source": "https://exolix.com"
+      },
       "operator": null,
       "caution": null
     },
@@ -1570,6 +1760,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -1593,6 +1786,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -1625,6 +1821,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://www.fightforthefuture.org/donate/cryptocurrency/"
@@ -1644,7 +1844,8 @@
         "XMR",
         "BTC",
         "ETH",
-        "ZEC"
+        "ZEC",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": null,
@@ -1654,6 +1855,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -1680,6 +1885,7 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [],
       "zec": null,
       "operator": null,
       "caution": null
@@ -1709,6 +1915,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": {
@@ -1740,6 +1949,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://freedom.press/donate/cryptocurrency/"
@@ -1772,6 +1985,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://www.freedomwallet.com/wallet"
@@ -1799,6 +2016,7 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [],
       "zec": null,
       "operator": null,
       "caution": null
@@ -1828,6 +2046,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -1841,7 +2062,8 @@
       "software": true,
       "resource": false,
       "accepts": [
-        "ZEC"
+        "ZEC",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": null,
@@ -1851,6 +2073,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://gemwallet.com/zcash-wallet/"
@@ -1890,6 +2115,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://www.genghis.pro/buy-gift-cards-with-zcash"
@@ -1920,6 +2149,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -1947,6 +2179,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://grapheneos.org/donate"
@@ -1963,7 +2199,9 @@
       "software": false,
       "resource": false,
       "accepts": [
-        "XMR"
+        "XMR",
+        "DASH",
+        "ZEC"
       ],
       "payment_methods": [],
       "onion": null,
@@ -1973,7 +2211,14 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
-      "zec": null,
+      "sections": [
+        "monero",
+        "zcash"
+      ],
+      "zec": {
+        "level": "shielded",
+        "source": "https://guarda.com/coins/zcash-wallet/"
+      },
       "operator": null,
       "caution": null
     },
@@ -2009,6 +2254,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -2044,6 +2293,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2068,6 +2320,7 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2094,6 +2347,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://i2pd.website/"
@@ -2118,6 +2375,7 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2144,6 +2402,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2179,6 +2440,9 @@
         }
       ],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2214,6 +2478,9 @@
         }
       ],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2236,7 +2503,8 @@
         "DOGE",
         "USDT",
         "USDC",
-        "ZEC"
+        "ZEC",
+        "DASH"
       ],
       "payment_methods": [
         "card"
@@ -2248,6 +2516,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -2284,6 +2556,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://intercambio.app/"
@@ -2317,6 +2593,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -2345,6 +2624,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://archive.org/donate/cryptocurrency/"
@@ -2372,6 +2654,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2393,6 +2678,7 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2417,6 +2703,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2442,6 +2731,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2468,6 +2760,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2491,6 +2786,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2514,6 +2812,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2539,6 +2840,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://labelhub.casa/"
@@ -2565,9 +2870,12 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
-        "level": "unknown",
-        "source": null
+        "level": "shielded",
+        "source": "https://laurel.cash/"
       },
       "operator": null,
       "caution": null
@@ -2584,7 +2892,8 @@
         "ZEC",
         "BTC",
         "LTC",
-        "DOGE"
+        "DOGE",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": null,
@@ -2594,6 +2903,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://leodex.io/"
@@ -2625,6 +2937,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -2655,6 +2971,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://lifeboat.com/ex/donate"
@@ -2680,7 +3000,9 @@
         "DOGE",
         "BNB",
         "XRP",
-        "TRX"
+        "TRX",
+        "DASH",
+        "ZEC"
       ],
       "payment_methods": [],
       "onion": null,
@@ -2690,7 +3012,14 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
-      "zec": null,
+      "sections": [
+        "monero",
+        "zcash"
+      ],
+      "zec": {
+        "level": "unknown",
+        "source": null
+      },
       "operator": null,
       "caution": null
     },
@@ -2714,6 +3043,7 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2738,6 +3068,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2752,7 +3085,8 @@
       "resource": false,
       "accepts": [
         "ZEC",
-        "XMR"
+        "XMR",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": null,
@@ -2762,6 +3096,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://dvpn.app/"
@@ -2788,6 +3126,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2811,6 +3152,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2834,6 +3178,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2859,6 +3206,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2889,6 +3239,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2913,6 +3266,7 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2938,6 +3292,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -2965,6 +3322,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://mynymbox.io/zcash-vps"
@@ -2997,6 +3358,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -3017,7 +3382,9 @@
         "BTC",
         "XNO",
         "USDC",
-        "USDT"
+        "USDT",
+        "ZEC",
+        "DASH"
       ],
       "payment_methods": [
         "card"
@@ -3029,7 +3396,14 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
-      "zec": null,
+      "sections": [
+        "monero",
+        "zcash"
+      ],
+      "zec": {
+        "level": "unknown",
+        "source": null
+      },
       "operator": null,
       "caution": null
     },
@@ -3064,6 +3438,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3087,6 +3464,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3135,6 +3515,9 @@
         }
       ],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3183,6 +3566,9 @@
         }
       ],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3231,6 +3617,9 @@
         }
       ],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3254,6 +3643,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -3286,6 +3678,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3307,7 +3702,8 @@
         "ETH",
         "USDT",
         "BNB",
-        "ADA"
+        "ADA",
+        "DASH"
       ],
       "payment_methods": [
         "NYM"
@@ -3319,6 +3715,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://nym.com/blog/nymvpn-with-zcash"
@@ -3347,6 +3747,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3377,6 +3780,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3392,7 +3798,8 @@
       "accepts": [
         "XMR",
         "BTC",
-        "USDT"
+        "USDT",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": null,
@@ -3402,6 +3809,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3428,6 +3838,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://okturtles.org/donate/"
@@ -3456,6 +3870,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3481,6 +3898,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://openprivacy.ca/donate/"
@@ -3499,7 +3920,8 @@
       "accepts": [
         "XMR",
         "BTC",
-        "ZEC"
+        "ZEC",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": "rnwis2whetqcj4oknksnc5l24jbh33nflunifff3xtjjonnoxu3ld6id.onion",
@@ -3509,6 +3931,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://orangefren.com"
@@ -3568,6 +3994,9 @@
         }
       ],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3593,6 +4022,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://overpay.com/pay-with-crypto"
@@ -3619,6 +4051,7 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3652,6 +4085,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3675,6 +4111,7 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3699,6 +4136,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3726,6 +4166,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://pikasim.com/esim-czech-republic"
@@ -3770,6 +4214,9 @@
         }
       ],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3805,6 +4252,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3828,6 +4278,7 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3851,6 +4302,7 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3876,6 +4328,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3900,6 +4355,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3929,6 +4387,7 @@
         }
       ],
       "section": "main",
+      "sections": [],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3954,6 +4413,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -3972,7 +4434,8 @@
         "BTC",
         "LTC",
         "ETH",
-        "USDT"
+        "USDT",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": null,
@@ -3982,6 +4445,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://rackfjell.com/payment-methods/"
@@ -4019,6 +4486,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": {
@@ -4058,6 +4528,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4084,6 +4557,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4103,7 +4579,14 @@
         "ETH",
         "USDT",
         "BCH",
-        "DASH"
+        "ZEC",
+        "DOGE",
+        "XRP",
+        "SOL",
+        "TRX",
+        "ADA",
+        "USDC",
+        "DAI"
       ],
       "payment_methods": [],
       "onion": null,
@@ -4113,7 +4596,14 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
-      "zec": null,
+      "sections": [
+        "monero",
+        "zcash"
+      ],
+      "zec": {
+        "level": "unknown",
+        "source": null
+      },
       "operator": null,
       "caution": null
     },
@@ -4138,6 +4628,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://riseup.net/en/donate"
@@ -4165,6 +4659,7 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4178,14 +4673,14 @@
       "software": false,
       "resource": false,
       "accepts": [
-        "XMR",
         "ZEC",
         "BTC",
         "ETH",
         "LTC",
         "DOGE",
         "SOL",
-        "USDT"
+        "USDT",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": null,
@@ -4194,7 +4689,10 @@
       "rating": null,
       "sponsored": false,
       "directory_marks": [],
-      "section": "main",
+      "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -4223,6 +4721,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -4262,6 +4764,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -4302,6 +4808,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4327,6 +4836,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4352,6 +4864,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4376,6 +4891,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": {
         "name": "Secure Communications Global Ltd",
@@ -4401,7 +4919,8 @@
         "LTC",
         "ETH",
         "ZEC",
-        "USDT"
+        "USDT",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": "silentxwxzkwpftbscmuwy5yuxbfvgzb2nlpzgc26rd4sdmimtujblid.onion",
@@ -4411,9 +4930,13 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
-        "level": "unknown",
-        "source": null
+        "level": "transparent",
+        "source": "https://silent.exchange/swap/btc-to-zec"
       },
       "operator": null,
       "caution": null
@@ -4440,6 +4963,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4464,6 +4990,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4487,6 +5016,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4521,6 +5053,9 @@
         }
       ],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4540,7 +5075,8 @@
         "FIRO",
         "NMC",
         "LTC",
-        "DOGE"
+        "DOGE",
+        "DASH"
       ],
       "payment_methods": [
         "EPIC",
@@ -4553,6 +5089,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4576,6 +5115,7 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4594,7 +5134,8 @@
         "ETH",
         "LTC",
         "USDT",
-        "ZEC"
+        "ZEC",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": null,
@@ -4604,6 +5145,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -4636,6 +5181,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4668,6 +5216,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -4694,6 +5246,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4721,6 +5276,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://tipz.cash/"
@@ -4754,6 +5312,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": {
@@ -4785,6 +5346,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://donate.torproject.org/cryptocurrency/"
@@ -4814,6 +5379,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4828,7 +5396,9 @@
       "resource": false,
       "accepts": [
         "XMR",
-        "BTC"
+        "BTC",
+        "DASH",
+        "ZEC"
       ],
       "payment_methods": [],
       "onion": null,
@@ -4838,7 +5408,14 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
-      "zec": null,
+      "sections": [
+        "monero",
+        "zcash"
+      ],
+      "zec": {
+        "level": "shielded",
+        "source": "https://trocador.app/"
+      },
       "operator": null,
       "caution": null
     },
@@ -4866,6 +5443,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4890,6 +5470,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://unredacted.org/donate/"
@@ -4906,9 +5490,11 @@
       "software": true,
       "resource": false,
       "accepts": [
+        "XMR",
         "ZEC",
         "BTC",
-        "ETH"
+        "ETH",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": null,
@@ -4917,7 +5503,11 @@
       "rating": null,
       "sponsored": false,
       "directory_marks": [],
-      "section": "zcash",
+      "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://unstoppable.money/"
@@ -4940,7 +5530,8 @@
         "LTC",
         "SOL",
         "USDT",
-        "USDC"
+        "USDC",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": "5gxnpixptykyv5fchr2qidjbrazjewswx77ddrqowpcmwmmgll57daid.onion",
@@ -4950,6 +5541,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4973,6 +5567,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -4999,6 +5596,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -5037,6 +5638,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://veriswap.co/en/coins"
@@ -5064,6 +5669,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://veylor.cash/"
@@ -5088,6 +5696,7 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [],
       "zec": null,
       "operator": null,
       "caution": null
@@ -5111,6 +5720,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://vizor.cash/"
@@ -5148,6 +5760,9 @@
         }
       ],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -5192,6 +5807,9 @@
         }
       ],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -5219,6 +5837,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://weblate.org/en/donate/"
@@ -5257,6 +5879,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -5291,6 +5917,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "transparent",
         "source": "https://www.wizardswap.io"
@@ -5319,6 +5949,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -5342,6 +5975,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -5365,6 +6001,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -5388,6 +6027,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -5414,6 +6056,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -5437,6 +6082,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -5460,6 +6108,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero"
+      ],
       "zec": null,
       "operator": null,
       "caution": null
@@ -5483,6 +6134,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "unknown",
         "source": null
@@ -5509,6 +6163,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://www.justzappit.xyz/"
@@ -5535,6 +6192,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://www.zcashnames.com/terms"
@@ -5560,7 +6220,8 @@
         "USDT",
         "USDC",
         "BNB",
-        "XRP"
+        "XRP",
+        "DASH"
       ],
       "payment_methods": [],
       "onion": null,
@@ -5570,9 +6231,13 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
-        "level": "unknown",
-        "source": null
+        "level": "transparent",
+        "source": "https://zcashswap.app/zec-to-btc"
       },
       "operator": null,
       "caution": null
@@ -5596,6 +6261,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://zechub.wiki/donation"
@@ -5622,9 +6290,12 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
-        "level": "unknown",
-        "source": null
+        "level": "shielded",
+        "source": "https://zecky.app/how.html"
       },
       "operator": null,
       "caution": null
@@ -5648,6 +6319,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://vergara.tech/products/zenith.html"
@@ -5674,6 +6348,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://github.com/zingolabs/zingo-mobile"
@@ -5700,9 +6377,12 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
-        "level": "unknown",
-        "source": null
+        "level": "shielded",
+        "source": "https://github.com/atmospherelabs-dev/zipher-app"
       },
       "operator": null,
       "caution": null
@@ -5726,6 +6406,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://hhanh00.github.io/zkool2/"
@@ -5752,6 +6435,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://zodl.com/"
@@ -5779,6 +6465,10 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "main",
+      "sections": [
+        "monero",
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://zornado.cash/terms"
@@ -5805,6 +6495,9 @@
       "sponsored": false,
       "directory_marks": [],
       "section": "zcash",
+      "sections": [
+        "zcash"
+      ],
       "zec": {
         "level": "shielded",
         "source": "https://ztrash.com/terms"
