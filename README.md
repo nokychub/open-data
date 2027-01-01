@@ -12,6 +12,17 @@
 <a href="https://nokychub.com/feed.xml"><b>RSS</b></a>
 </p>
 
+<p align="center">
+The directory in your language: <a href="https://nokychub.com/">English</a> ·
+<a href="https://nokychub.com/ja/">日本語</a> ·
+<a href="https://nokychub.com/ko/">한국어</a> ·
+<a href="https://nokychub.com/zh-hans/">简体中文</a> ·
+<a href="https://nokychub.com/zh-hant/">繁體中文</a> ·
+<a href="https://nokychub.com/th/">ไทย</a> ·
+<a href="https://nokychub.com/hi/">हिन्दी</a> ·
+<a href="https://nokychub.com/ar/">العربية</a>
+</p>
+
 nokychub is a community directory of services you can use with Monero or Zcash, without handing over your passport or other hassle. Every grade comes from the service's own terms, with sources.
 
 This repository holds our open data, refreshed once a day, and the description of our MCP server. The code of the site is not here. Cloning this repository does not require a selfie.
