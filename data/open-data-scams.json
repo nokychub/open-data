@@ -20,15 +20,43 @@
       "licence_url": "https://creativecommons.org/licenses/by/4.0/"
     }
   ],
-  "generated": "2026-12-31T21:11:32Z",
+  "generated": "2027-01-02T00:28:25Z",
   "license": {
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "attribution": "nokychub.com",
   "license_scope": "The licence covers our own data and text; quotes from services' terms remain their owners' and are quoted for reference.",
-  "count": 104,
+  "count": 105,
   "records": [
+    {
+      "domain": "neverkyc.com",
+      "name": "NEVERKYC.COM",
+      "kind": "marked as scam by XMRList",
+      "source": {
+        "name": "XMRList",
+        "url": "https://xmrlist.com/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://xmrlist.com/site/neverkyc-com",
+      "date": null,
+      "notice": "Not checked by nokychub"
+    },
+    {
+      "domain": "neverkyc.com",
+      "name": "NEVERKYC.COM",
+      "kind": "exit scam",
+      "source": {
+        "name": "nokycswap.me",
+        "url": "https://nokycswap.me/scams/",
+        "licence": "CC BY 4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "entry_url": "https://nokycswap.me/scams/#neverkyc",
+      "date": "2027-01-01",
+      "notice": "Not checked by nokychub"
+    },
     {
       "domain": "pablo.cash",
       "name": "Pablo.Cash",
@@ -278,20 +306,6 @@
         "licence_url": "https://creativecommons.org/licenses/by/4.0/"
       },
       "entry_url": "https://xmr.club/exchanges/octoswap",
-      "date": null,
-      "notice": "Not checked by nokychub"
-    },
-    {
-      "domain": "neverkyc.com",
-      "name": "NEVERKYC.COM",
-      "kind": "marked as scam by XMRList",
-      "source": {
-        "name": "XMRList",
-        "url": "https://xmrlist.com/",
-        "licence": "CC BY 4.0",
-        "licence_url": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "entry_url": "https://xmrlist.com/site/neverkyc-com",
       "date": null,
       "notice": "Not checked by nokychub"
     },
